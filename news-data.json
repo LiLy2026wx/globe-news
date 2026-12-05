@@ -1,10 +1,47 @@
 {
-  "_generated": "2026-12-05T12:35:59+08:00",
+  "_generated": "2026-12-05T12:45:11+08:00",
   "_countries": 30,
   "China": {
-    "_meta": "2026-12-05 12:35 · 自动抓取",
-    "politics": [],
+    "_meta": "2026-12-05 12:45 · 自动抓取",
+    "politics": [
+      {
+        "title": "聚焦全过程人民民主、制度型开放与地方治理 人大政治学论坛2026举行",
+        "time": "2小时前",
+        "source": "人大新闻网",
+        "url": "https://news.ruc.edu.cn/2128373385436278785.html"
+      },
+      {
+        "title": "《二十大以来重要文献选编》中册主要篇目介绍_党中央精神_首都之窗",
+        "time": "3小时前",
+        "source": "北京市人民政府门户网站",
+        "url": "https://www.beijing.gov.cn/ywdt/dzyjs/202612/t20261205_4969162.html"
+      },
+      {
+        "title": "德语媒体：中国模式不值得西方效仿",
+        "time": "13小时前",
+        "source": "DW.com",
+        "url": "https://www.baidu.com/s?wd=%E5%BE%B7%E8%AF%AD%E5%AA%92%E4%BD%93%EF%BC%9A%E4%B8%AD%E5%9B%BD%E6%A8%A1%E5%BC%8F%E4%B8%8D%E5%80%BC%E5%BE%97%E8%A5%BF%E6%96%B9%E6%95%88%E4%BB%BF"
+      },
+      {
+        "title": "美籍学者敏辛被中国移送刑事羁押设施，美国务院:“正积极努力促其获释”",
+        "time": "7小时前",
+        "source": "美国之音",
+        "url": "https://www.baidu.com/s?wd=%E7%BE%8E%E7%B1%8D%E5%AD%A6%E8%80%85%E6%95%8F%E8%BE%9B%E8%A2%AB%E4%B8%AD%E5%9B%BD%E7%A7%BB%E9%80%81%E5%88%91%E4%BA%8B%E7%BE%81%E6%8A%BC%E8%AE%BE%E6%96%BD%EF%BC%8C%E7%BE%8E%E5%9B%BD%E5%8A%A1%E9%99%A2%3A%E2%80%9C%E6%AD%A3%E7%A7%AF%E6%9E%81%E5%8A%AA%E5%8A%9B%E4%BF%83%E5%85%B6%E8%8E%B7%E9%87%8A%E2%80%9D"
+      },
+      {
+        "title": "世界为何需要“读懂中国”",
+        "time": "5小时前",
+        "source": "人民日报",
+        "url": "http://paper.people.com.cn/rmrbhwb/pc/content/202612/05/content_30194837.html"
+      }
+    ],
     "military": [
+      {
+        "title": "中国：从工业霸主到军事霸主",
+        "time": "8小时前",
+        "source": "RFI",
+        "url": "https://www.baidu.com/s?wd=%E4%B8%AD%E5%9B%BD%EF%BC%9A%E4%BB%8E%E5%B7%A5%E4%B8%9A%E9%9C%B8%E4%B8%BB%E5%88%B0%E5%86%9B%E4%BA%8B%E9%9C%B8%E4%B8%BB"
+      },
       {
         "title": "[国防军事早报]第十六届中国航展将在珠海举办 空军多型战机参加全流程演练",
         "time": "10小时前",
@@ -12,22 +49,16 @@
         "url": "https://tv.cctv.com/2026/12/05/VIDEQSLcd2gX4FxFzzDbNV0O261205.shtml"
       },
       {
-        "title": "中国：从工业霸主到军事霸主",
-        "time": "7小时前",
-        "source": "RFI",
-        "url": "https://www.baidu.com/s?wd=%E4%B8%AD%E5%9B%BD%EF%BC%9A%E4%BB%8E%E5%B7%A5%E4%B8%9A%E9%9C%B8%E4%B8%BB%E5%88%B0%E5%86%9B%E4%BA%8B%E9%9C%B8%E4%B8%BB"
-      },
-      {
-        "title": "西方军事专家：“只有泰国知道，中国早已是世界最强超级大国了”",
-        "time": "56分钟前",
-        "source": "新浪网",
-        "url": "https://k.sina.com.cn/article_7879923847_1d5ae188702001lckr.html"
-      },
-      {
         "title": "中国据报首次尝试从太空拦截地面导弹 或改变未来战争形态",
         "time": "5小时前",
         "source": "联合早报",
         "url": "https://www.zaobao.com.sg/news/china/story20261205-10108077"
+      },
+      {
+        "title": "西方军事专家：“只有泰国知道，中国早已是世界最强超级大国了”",
+        "time": "1小时前",
+        "source": "新浪网",
+        "url": "https://k.sina.com.cn/article_7879923847_1d5ae188702001lckr.html"
       },
       {
         "title": "礼赞荣光向百年——5年来军事文学巡礼",
@@ -83,34 +114,65 @@
       },
       {
         "title": "美国限制措施促使中国科技巨头转向本土芯片",
-        "time": "36分钟前",
+        "time": "45分钟前",
         "source": "IDNFinancials",
         "url": "https://www.idnfinancials.com/cn/news/72752/%E7%BE%8E%E5%9B%BD%E9%99%90%E5%88%B6%E6%8E%AA%E6%96%BD%E4%BF%83%E4%BD%BF%E4%B8%AD%E5%9B%BD%E7%A7%91%E6%8A%80%E5%B7%A8%E5%A4%B4%E8%BD%AC%E5%90%91%E6%9C%AC%E5%9C%9F%E8%8A%AF%E7%89%87"
-      },
-      {
-        "title": "2026“艺术与科学的交汇—绿色的呼唤”音乐会在京举行",
-        "time": "16小时前",
-        "source": "中国科技网",
-        "url": "https://www.stdaily.com/web/gdxw/2026-12/04/content_624756.html"
       },
       {
         "title": "国际科创合作环境趋复杂，中国成为重点领域规则共创者",
         "time": "17小时前",
         "source": "Sohu",
         "url": "https://m.sohu.com/a/1110473575_114986?scm=10001.325_13-325_13.0.0-0-0-0-0.5_1334"
+      },
+      {
+        "title": "2026“艺术与科学的交汇—绿色的呼唤”音乐会在京举行",
+        "time": "16小时前",
+        "source": "中国科技网",
+        "url": "https://www.stdaily.com/web/gdxw/2026-12/04/content_624756.html"
       }
     ],
-    "aviation": [],
+    "aviation": [
+      {
+        "title": "第十六届中国国际航空航天博览会组织多型参展飞机进行适应性飞行",
+        "time": "14小时前",
+        "source": "新华网",
+        "url": "https://www.news.cn/photo/20261204/1cf8fdbfc9b34b449dfb2ac2b79756c6/c.html"
+      },
+      {
+        "title": "蓝天珠海，长空征程！用这支MV致敬中国航空航天事业",
+        "time": "17小时前",
+        "source": "珠海网",
+        "url": "https://pub-zhtb.hizh.cn/a/202612/04/AP6b12a539e4b033a8685a4806.html"
+      },
+      {
+        "title": "周闽：30年全勤中国航展 用百万张照片定格中国航空腾飞史丨C视觉·大家谈(26)",
+        "time": "2小时前",
+        "source": "四川新闻",
+        "url": "https://sichuan.scol.com.cn/ggxw/202612/83368964.html"
+      },
+      {
+        "title": "第五届中国国际航空航天博览会",
+        "time": "44分钟前",
+        "source": "Sohu",
+        "url": "https://m.sohu.com/a/1110708240_122014422?scm=10001.325_13-325_13.0.0-0-0-0-0.5_1334"
+      },
+      {
+        "title": "第十六届中国国际航空航天博览会",
+        "time": "4小时前",
+        "source": "新浪网",
+        "url": "https://k.sina.com.cn/article_5953466437_162dab0450670bjb9y.html?from=mil"
+      }
+    ],
     "_intensity": {
-      "politics": 0,
-      "military": 56,
+      "politics": 100,
+      "military": 58,
       "economy": 100,
       "technology": 49,
-      "aviation": 0
+      "aviation": 31
     }
   },
   "United States of America": {
-    "_meta": "2026-12-05 12:35 · 自动抓取",
+    "_meta": "2026-12-05 12:45 · 自动抓取",
     "politics": [
       {
         "title": "美众院情报委员会要求黄仁勋9日出席其全体成员保密听证会",
@@ -151,16 +213,16 @@
         "url": "https://www.baidu.com/s?wd=%E7%89%B9%E6%9C%97%E6%99%AE%E6%80%BB%E7%BB%9F%E5%9C%A8%E9%87%8C%E6%A0%B9%E5%9B%BD%E9%98%B2%E8%AE%BA%E5%9D%9B%E8%AE%B2%E8%AF%9D%EF%BC%8C%E5%91%BC%E5%90%81%E5%9B%BD%E4%BC%9A%E6%89%B9%E5%87%861.5%E4%B8%87%E4%BA%BF%E7%BE%8E%E5%85%83%E5%9B%BD%E9%98%B2%E9%A2%84%E7%AE%97"
       },
       {
-        "title": "[军事报道]土耳其将继续就F-35战机项目与美国磋商",
-        "time": "16小时前",
-        "source": "央视网",
-        "url": "https://tv.cctv.com/2026/12/04/VIDEZwLshBxnfJK6RkVuEwr5261204.shtml"
-      },
-      {
         "title": "美智库报告指中国2024年军备采购开支超越美国",
         "time": "10小时前",
         "source": "RFI",
         "url": "https://www.baidu.com/s?wd=%E7%BE%8E%E6%99%BA%E5%BA%93%E6%8A%A5%E5%91%8A%E6%8C%87%E4%B8%AD%E5%9B%BD2024%E5%B9%B4%E5%86%9B%E5%A4%87%E9%87%87%E8%B4%AD%E5%BC%80%E6%94%AF%E8%B6%85%E8%B6%8A%E7%BE%8E%E5%9B%BD"
+      },
+      {
+        "title": "[军事报道]土耳其将继续就F-35战机项目与美国磋商",
+        "time": "16小时前",
+        "source": "央视网",
+        "url": "https://tv.cctv.com/2026/12/04/VIDEZwLshBxnfJK6RkVuEwr5261204.shtml"
       },
       {
         "title": "美高官人前与民众互动，人后退守军事基地，美国社会矛盾越发突出",
@@ -170,7 +232,7 @@
       },
       {
         "title": "美军和日本自卫队的400名队员同时空降…美日举行历史最大规模的军演",
-        "time": "1小时前",
+        "time": "2小时前",
         "source": "朝鮮日報中文版",
         "url": "https://cnnews.chosun.com/client/news/viw.asp?cate=C01&mcate=M1003&nNewsNumb=20260965394&nidx=65395"
       }
@@ -178,7 +240,7 @@
     "economy": [
       {
         "title": "美联储褐皮书释放复杂信号：通胀难降、消费分化，AI投资仍火热",
-        "time": "6小时前",
+        "time": "7小时前",
         "source": "财联社",
         "url": "https://www.cls.cn/detail/2472527"
       },
@@ -201,10 +263,10 @@
         "url": "https://m.yicai.com/video/103469096.html"
       },
       {
-        "title": "美国11月减少6,000个就业岗位，失业率降至4%",
+        "title": "美国华人女子登机后被勒令从头等舱降至经济舱，给白人让座，美航拒绝道歉",
         "time": "3小时前",
-        "source": "华尔街日报中文网",
-        "url": "https://www.baidu.com/s?wd=%E7%BE%8E%E5%9B%BD11%E6%9C%88%E5%87%8F%E5%B0%916%2C000%E4%B8%AA%E5%B0%B1%E4%B8%9A%E5%B2%97%E4%BD%8D%EF%BC%8C%E5%A4%B1%E4%B8%9A%E7%8E%87%E9%99%8D%E8%87%B34%25"
+        "source": "凤凰网",
+        "url": "https://news.ifeng.com/c/8ybQ2SlNfpQ"
       }
     ],
     "technology": [
@@ -233,10 +295,10 @@
         "url": "https://www.thepaper.cn/newsDetail_forward_34624786"
       },
       {
-        "title": "丁迪：美国科技巨头转型正从能力、规则与结构层面挑战主权国家体系",
-        "time": "17小时前",
-        "source": "虎嗅网",
-        "url": "https://www.huxiu.com/article/4911013.html"
+        "title": "美智库报告指中国2024年军备采购开支超越美国",
+        "time": "10小时前",
+        "source": "RFI",
+        "url": "https://www.baidu.com/s?wd=%E7%BE%8E%E6%99%BA%E5%BA%93%E6%8A%A5%E5%91%8A%E6%8C%87%E4%B8%AD%E5%9B%BD2024%E5%B9%B4%E5%86%9B%E5%A4%87%E9%87%87%E8%B4%AD%E5%BC%80%E6%94%AF%E8%B6%85%E8%B6%8A%E7%BE%8E%E5%9B%BD"
       }
     ],
     "aviation": [
@@ -248,9 +310,15 @@
       },
       {
         "title": "前NASA承包人员盗窃月球车车轮，试图在社交平台上出售",
-        "time": "22小时前",
+        "time": "23小时前",
         "source": "观察者网",
         "url": "https://www.guancha.cn/GuoJi%C2%B7ZhanLue/2026_12_04_911049.shtml"
+      },
+      {
+        "title": "美国探月器的轮子被偷了",
+        "time": "23小时前",
+        "source": "新华网",
+        "url": "http://www.xinhuanet.com/20261204/343cbb87cf6241b4bfe9300f2a41dda4/c.html"
       },
       {
         "title": "美媒：以2000美元价格挂上网络交易平台，NASA前承包人员承认盗窃一月球车车轮",
@@ -263,24 +331,18 @@
         "time": "23小时前",
         "source": "凤凰网",
         "url": "https://news.ifeng.com/c/8yZz9N9XfdI"
-      },
-      {
-        "title": "#美国探月器的轮子被偷了# 美国的所谓无人驾驶也肯定成功不了，不是技术不过关，而是无人设备无法适应野蛮的社会。 ​",
-        "time": "19小时前",
-        "source": "新浪网",
-        "url": "https://www.sina.cn/news/detail/5372443079478497.html"
       }
     ],
     "_intensity": {
       "politics": 47,
-      "military": 70,
-      "economy": 100,
+      "military": 71,
+      "economy": 98,
       "technology": 100,
-      "aviation": 16
+      "aviation": 15
     }
   },
   "Russia": {
-    "_meta": "2026-12-05 12:35 · 自动抓取",
+    "_meta": "2026-12-05 12:45 · 自动抓取",
     "politics": [
       {
         "title": "所谓法英领袖涉及俄乌冲突通话“完全出自俄罗斯宣传” 欧盟谴责",
@@ -315,6 +377,12 @@
     ],
     "military": [
       {
+        "title": "密谋把俄罗斯赶回草原？英法秘密通话泄露，梅德韦杰夫放话核打击",
+        "time": "4小时前",
+        "source": "凤凰网",
+        "url": "https://mil.ifeng.com/c/8yZsLOPnFDz"
+      },
+      {
         "title": "爱沙尼亚外长：乌克兰有权攻击俄罗斯，即使在波罗的海也是如此",
         "time": "6小时前",
         "source": "Sohu",
@@ -325,12 +393,6 @@
         "time": "5小时前",
         "source": "新浪网",
         "url": "https://k.sina.com.cn/article_7879923854_1d5ae188e02001y7ct.html"
-      },
-      {
-        "title": "密谋把俄罗斯赶回草原？英法秘密通话泄露，梅德韦杰夫放话核打击",
-        "time": "3小时前",
-        "source": "凤凰网",
-        "url": "https://mil.ifeng.com/c/8yZsLOPnFDz"
       },
       {
         "title": "英国宣布制裁参与俄“黎明”卫星系统研发的企业",
@@ -417,40 +479,40 @@
         "url": "https://www.news.cn/world/20261204/52e0d5bdc6d84890af1327ccf84d539a/c.html"
       },
       {
+        "title": "俄罗斯“勇士”飞行表演队进行适应性飞行",
+        "time": "17小时前",
+        "source": "Sohu",
+        "url": "https://m.sohu.com/a/1110470805_267106?scm=10001.325_13-325_13.0.0-0-0-0-0.5_1334"
+      },
+      {
         "title": "第十六届中国国际航空航天博览会组织多型参展飞机进行适应性飞行",
         "time": "6小时前",
         "source": "中国青年网",
         "url": "https://picture.youth.cn/qtdb/202612/t20261205_16999433.htm"
       },
       {
-        "title": "俄罗斯“勇士”飞行表演队进行适应性飞行",
-        "time": "16小时前",
-        "source": "Sohu",
-        "url": "https://m.sohu.com/a/1110470805_267106?scm=10001.325_13-325_13.0.0-0-0-0-0.5_1334"
+        "title": "俄罗斯联邦空天军“勇士”飞行表演队在珠海进行场地适应性训练",
+        "time": "17小时前",
+        "source": "中国新闻网",
+        "url": "https://www.chinanews.com.cn/tp/hd2011/2026/12-04/1212653.shtml"
       },
       {
         "title": "第十六届中国国际航空航天博览会组织多型参展飞机进行适应性飞行",
         "time": "14小时前",
         "source": "新浪网",
         "url": "https://wap.cj.sina.cn/pc/7x24/5259784"
-      },
-      {
-        "title": "俄罗斯联邦空天军“勇士”飞行表演队在珠海进行场地适应性训练",
-        "time": "16小时前",
-        "source": "中国新闻网",
-        "url": "https://www.chinanews.com.cn/tp/hd2011/2026/12-04/1212653.shtml"
       }
     ],
     "_intensity": {
-      "politics": 39,
+      "politics": 38,
       "military": 72,
-      "economy": 43,
+      "economy": 42,
       "technology": 49,
-      "aviation": 24
+      "aviation": 22
     }
   },
   "Japan": {
-    "_meta": "2026-12-05 12:35 · 自动抓取",
+    "_meta": "2026-12-05 12:45 · 自动抓取",
     "politics": [
       {
         "title": "央视网：日本众议院通过削减议席相关法案 专家分析 政治审议空洞化 少数派难以制衡多数派",
@@ -466,13 +528,13 @@
       },
       {
         "title": "日本内阁或于18日决定新安保三文件 是否大增军费政府进退两难",
-        "time": "17小时前",
+        "time": "18小时前",
         "source": "RFI",
         "url": "https://www.baidu.com/s?wd=%E6%97%A5%E6%9C%AC%E5%86%85%E9%98%81%E6%88%96%E4%BA%8E18%E6%97%A5%E5%86%B3%E5%AE%9A%E6%96%B0%E5%AE%89%E4%BF%9D%E4%B8%89%E6%96%87%E4%BB%B6%20%E6%98%AF%E5%90%A6%E5%A4%A7%E5%A2%9E%E5%86%9B%E8%B4%B9%E6%94%BF%E5%BA%9C%E8%BF%9B%E9%80%80%E4%B8%A4%E9%9A%BE"
       },
       {
         "title": "日本官房长官：高市早苗以政治资金支付化妆费“没有任何问题”",
-        "time": "19小时前",
+        "time": "20小时前",
         "source": "凤凰网",
         "url": "https://news.ifeng.com/c/8yaQhm0ldTW"
       },
@@ -509,10 +571,10 @@
         "url": "https://tv.cctv.com/2026/12/03/VIDE5bvTGz4v6zmfM7BYiW5H261203.shtml"
       },
       {
-        "title": "防卫费之争未息 “军援”扩武不止 日本“再军事化”持续加码",
-        "time": "5小时前",
-        "source": "Sohu",
-        "url": "https://m.sohu.com/a/1110619793_121443915?scm=10001.325_13-325_13.0.0-0-0-0-0.5_1334"
+        "title": "视频丨防卫费之争未息 “军援”扩武不止 日本“再军事化”持续加码- 国际",
+        "time": "1小时前",
+        "source": "中工网",
+        "url": "https://www.workercn.cn/c/2026-12-05/8956503.shtml"
       }
     ],
     "economy": [
@@ -550,7 +612,7 @@
     "technology": [
       {
         "title": "日本超级计算机“富岳”未设信息安全专员",
-        "time": "6小时前",
+        "time": "7小时前",
         "source": "共同网",
         "url": "https://china.kyodonews.net/articles/-/19218"
       },
@@ -561,16 +623,16 @@
         "url": "https://www.keguanjp.com/kgjp_zhengc/kgjp_zhengc/pt20261204000014.html"
       },
       {
-        "title": "日本内阁或于18日决定新安保三文件 是否大增军费政府进退两难",
-        "time": "17小时前",
-        "source": "RFI",
-        "url": "https://www.baidu.com/s?wd=%E6%97%A5%E6%9C%AC%E5%86%85%E9%98%81%E6%88%96%E4%BA%8E18%E6%97%A5%E5%86%B3%E5%AE%9A%E6%96%B0%E5%AE%89%E4%BF%9D%E4%B8%89%E6%96%87%E4%BB%B6%20%E6%98%AF%E5%90%A6%E5%A4%A7%E5%A2%9E%E5%86%9B%E8%B4%B9%E6%94%BF%E5%BA%9C%E8%BF%9B%E9%80%80%E4%B8%A4%E9%9A%BE"
-      },
-      {
         "title": "越共中央总书记、国家主席苏林：科学成就，唯有惠及民生、改善生活，才算真正圆满。",
-        "time": "51分钟前",
+        "time": "1小时前",
         "source": "cn.baochinhphu.vn",
         "url": "https://cn.baochinhphu.vn/%E8%B6%8A%E5%85%B1%E4%B8%AD%E5%A4%AE%E6%80%BB%E4%B9%A6%E8%AE%B0%E5%9B%BD%E5%AE%B6%E4%B8%BB%E5%B8%AD%E8%8B%8F%E6%9E%97%E7%A7%91%E5%AD%A6%E6%88%90%E5%B0%B1%E5%94%AF%E6%9C%89%E6%83%A0%E5%8F%8A%E6%B0%91%E7%94%9F%E6%94%B9%E5%96%84%E7%94%9F%E6%B4%BB%E6%89%8D%E7%AE%97%E7%9C%9F%E6%AD%A3%E5%9C%86%E6%BB%A1-116261205104222602.htm"
+      },
+      {
+        "title": "日本内阁或于18日决定新安保三文件 是否大增军费政府进退两难",
+        "time": "18小时前",
+        "source": "RFI",
+        "url": "https://www.baidu.com/s?wd=%E6%97%A5%E6%9C%AC%E5%86%85%E9%98%81%E6%88%96%E4%BA%8E18%E6%97%A5%E5%86%B3%E5%AE%9A%E6%96%B0%E5%AE%89%E4%BF%9D%E4%B8%89%E6%96%87%E4%BB%B6%20%E6%98%AF%E5%90%A6%E5%A4%A7%E5%A2%9E%E5%86%9B%E8%B4%B9%E6%94%BF%E5%BA%9C%E8%BF%9B%E9%80%80%E4%B8%A4%E9%9A%BE"
       },
       {
         "title": "日本自残案件呈增加趋势",
@@ -594,7 +656,7 @@
       },
       {
         "title": "美国最失算的军售：给日本F-16图纸，却被偷偷造出了平成零战F-2",
-        "time": "9小时前",
+        "time": "10小时前",
         "source": "Sohu",
         "url": "https://m.sohu.com/a/1110567140_122481685?scm=10001.325_13-325_13.0.0-0-0-0-0.5_1334"
       },
@@ -614,13 +676,13 @@
     "_intensity": {
       "politics": 33,
       "military": 22,
-      "economy": 66,
+      "economy": 62,
       "technology": 49,
       "aviation": 7
     }
   },
   "Germany": {
-    "_meta": "2026-12-05 12:35 · 自动抓取",
+    "_meta": "2026-12-05 12:45 · 自动抓取",
     "politics": [
       {
         "title": "德国最新民意调查显示 民众对援助乌克兰支持力度下降 萨安州可能选出选择党主席令人不安",
@@ -636,7 +698,7 @@
       },
       {
         "title": "今年6月，台湾外长林佳龙来到德国，虽然不是官方邀请，也没有媒体报道，但这种访问几年前难以想象。11月，台湾安全会议副秘书长林飞帆在柏林与德国军方同台讨论。这些折射出德国对台政策的悄然变化。",
-        "time": "16小时前",
+        "time": "12小时前",
         "source": "DW.com",
         "url": "https://www.baidu.com/s?wd=%E4%BB%8A%E5%B9%B46%E6%9C%88%EF%BC%8C%E5%8F%B0%E6%B9%BE%E5%A4%96%E9%95%BF%E6%9E%97%E4%BD%B3%E9%BE%99%E6%9D%A5%E5%88%B0%E5%BE%B7%E5%9B%BD%EF%BC%8C%E8%99%BD%E7%84%B6%E4%B8%8D%E6%98%AF%E5%AE%98%E6%96%B9%E9%82%80%E8%AF%B7%EF%BC%8C%E4%B9%9F%E6%B2%A1%E6%9C%89%E5%AA%92%E4%BD%93%E6%8A%A5%E9%81%93%EF%BC%8C%E4%BD%86%E8%BF%99%E7%A7%8D%E8%AE%BF%E9%97%AE%E5%87%A0%E5%B9%B4%E5%89%8D%E9%9A%BE%E4%BB%A5%E6%83%B3%E8%B1%A1%E3%80%8211%E6%9C%88%EF%BC%8C%E5%8F%B0%E6%B9%BE%E5%AE%89%E5%85%A8%E4%BC%9A%E8%AE%AE%E5%89%AF%E7%A7%98%E4%B9%A6%E9%95%BF%E6%9E%97%E9%A3%9E%E5%B8%86%E5%9C%A8%E6%9F%8F%E6%9E%97%E4%B8%8E%E5%BE%B7%E5%9B%BD%E5%86%9B%E6%96%B9%E5%90%8C%E5%8F%B0%E8%AE%A8%E8%AE%BA%E3%80%82%E8%BF%99%E4%BA%9B%E6%8A%98%E5%B0%84%E5%87%BA%E5%BE%B7%E5%9B%BD%E5%AF%B9%E5%8F%B0%E6%94%BF%E7%AD%96%E7%9A%84%E6%82%84%E7%84%B6%E5%8F%98%E5%8C%96%E3%80%82"
       },
@@ -647,10 +709,10 @@
         "url": "https://www.chinanews.com.cn/gn/2026/12-04/10742725.shtml"
       },
       {
-        "title": "俄罗斯袭乌克兰酿24死 德国大使馆遭波及",
-        "time": "21小时前",
-        "source": "SWI swissinfo.ch",
-        "url": "https://www.swissinfo.ch/chi/%E4%BF%84%E7%BD%97%E6%96%AF%E8%A2%AD%E4%B9%8C%E5%85%8B%E5%85%B0%E9%85%BF24%E6%AD%BB%E3%80%80%E5%BE%B7%E5%9B%BD%E5%A4%A7%E4%BD%BF%E9%A6%86%E9%81%AD%E6%B3%A2%E5%8F%8A/92479211"
+        "title": "要闻解说 - 德国成近期第六个驻乌外交机构遭袭国家，波兰提议北约拦截俄导弹，美警告战争外溢",
+        "time": "1天前",
+        "source": "RFI",
+        "url": "https://www.baidu.com/s?wd=%E8%A6%81%E9%97%BB%E8%A7%A3%E8%AF%B4%20-%20%E5%BE%B7%E5%9B%BD%E6%88%90%E8%BF%91%E6%9C%9F%E7%AC%AC%E5%85%AD%E4%B8%AA%E9%A9%BB%E4%B9%8C%E5%A4%96%E4%BA%A4%E6%9C%BA%E6%9E%84%E9%81%AD%E8%A2%AD%E5%9B%BD%E5%AE%B6%EF%BC%8C%E6%B3%A2%E5%85%B0%E6%8F%90%E8%AE%AE%E5%8C%97%E7%BA%A6%E6%8B%A6%E6%88%AA%E4%BF%84%E5%AF%BC%E5%BC%B9%EF%BC%8C%E7%BE%8E%E8%AD%A6%E5%91%8A%E6%88%98%E4%BA%89%E5%A4%96%E6%BA%A2"
       }
     ],
     "military": [
@@ -688,7 +750,7 @@
     "economy": [
       {
         "title": "德国工商大会对外经济部负责人：中国企业投资为德国创造培训和就业机会",
-        "time": "17小时前",
+        "time": "18小时前",
         "source": "中新经纬",
         "url": "https://www.jwview.com/jingwei/html/12-04/699559.shtml"
       },
@@ -738,7 +800,7 @@
       },
       {
         "title": "奥迪中国持续调整人员涉及多部门 知情人士称补偿“N+4”",
-        "time": "2小时前",
+        "time": "3小时前",
         "source": "驱动之家",
         "url": "https://news.mydrivers.com/1/1171/1171073.htm"
       },
@@ -775,14 +837,14 @@
         "url": "https://mh2.in-en.com/html/h2-2447661.shtml"
       },
       {
-        "title": "以色列成功试射新一代箭4反导拦截弹，10马赫拦截弹瞄准高超音速威胁",
-        "time": "1天前",
-        "source": "凤凰网",
-        "url": "https://mil.ifeng.com/c/8yYpm7bdd8O"
+        "title": "德国初创企业伊萨尔航天公布“光谱超重型”火箭计划瞄准SpaceX腾出的市场空间- 科学探索",
+        "time": "20小时前",
+        "source": "cnBeta.COM",
+        "url": "https://www.cnbeta.com.tw/articles/science/1589328.htm"
       }
     ],
     "_intensity": {
-      "politics": 37,
+      "politics": 38,
       "military": 40,
       "economy": 35,
       "technology": 42,
@@ -790,7 +852,7 @@
     }
   },
   "United Kingdom": {
-    "_meta": "2026-12-05 12:35 · 自动抓取",
+    "_meta": "2026-12-05 12:45 · 自动抓取",
     "politics": [
       {
         "title": "英镑下跌，因美国通胀意外，英国政治动荡施压",
@@ -800,7 +862,7 @@
       },
       {
         "title": "中国：从工业霸主到军事霸主",
-        "time": "7小时前",
+        "time": "8小时前",
         "source": "RFI",
         "url": "https://www.baidu.com/s?wd=%E4%B8%AD%E5%9B%BD%EF%BC%9A%E4%BB%8E%E5%B7%A5%E4%B8%9A%E9%9C%B8%E4%B8%BB%E5%88%B0%E5%86%9B%E4%BA%8B%E9%9C%B8%E4%B8%BB"
       },
@@ -817,13 +879,19 @@
         "url": "https://www.cls.cn/detail/2537541"
       },
       {
-        "title": "英欧再“握手”，“心结”能解吗？",
-        "time": "1天前",
-        "source": "京报网",
-        "url": "https://xinwen.bjd.com.cn/content/s6b1100b3e4b039a8e2f45679.html"
+        "title": "专访伦敦金融城市长：从特殊风险承保到绿色债券，中企投资伦敦有很多机遇",
+        "time": "18小时前",
+        "source": "Sohu",
+        "url": "https://m.sohu.com/a/1110446703_114986?scm=10001.325_13-325_13.0.0-0-0-0-0.5_1334"
       }
     ],
     "military": [
+      {
+        "title": "中国：从工业霸主到军事霸主",
+        "time": "8小时前",
+        "source": "RFI",
+        "url": "https://www.baidu.com/s?wd=%E4%B8%AD%E5%9B%BD%EF%BC%9A%E4%BB%8E%E5%B7%A5%E4%B8%9A%E9%9C%B8%E4%B8%BB%E5%88%B0%E5%86%9B%E4%BA%8B%E9%9C%B8%E4%B8%BB"
+      },
       {
         "title": "俄乌战火外溢警报炸响！英国紧急摸排10万老兵，提前做好最坏打算",
         "time": "2小时前",
@@ -837,22 +905,16 @@
         "url": "https://tv.cctv.com/2026/12/03/VIDEgyaev5CG747XjFNzjtJ3261203.shtml"
       },
       {
-        "title": "俄外交部就网传通话记录召见英国和法国驻俄大使",
-        "time": "12小时前",
-        "source": "央广网",
-        "url": "https://news.cnr.cn/sq/20261204/t20261204_527893087.shtml"
-      },
-      {
         "title": "瑞典掏战机，英国出导弹，乌克兰：期待“流星”、“鹰狮”同时到",
         "time": "21小时前",
         "source": "凤凰网",
         "url": "https://mil.ifeng.com/c/8yaA5Mv5M5P"
       },
       {
-        "title": "英国海上贸易行动办公室通报多起船舶遇袭事件",
-        "time": "1天前",
-        "source": "中国日报网",
-        "url": "https://cn.chinadaily.com.cn/a/202612/04/WS6b11fe11e4b0e14252fcf3d0.html"
+        "title": "車庫裡的二戰傳奇：英國工程師20年守護夢",
+        "time": "6小时前",
+        "source": "大紀元",
+        "url": "https://www.epochtimes.com/gb/26/12/4/n14900994.htm/amp"
       }
     ],
     "economy": [
@@ -863,10 +925,10 @@
         "url": "https://www.chinanews.com.cn/gj/2026/12-04/10743122.shtml"
       },
       {
-        "title": "AI熄火，全球资金涌向“旧经济”避险：英国富时100突破11000点创历史新高- 全天候科技",
-        "time": "2小时前",
-        "source": "https://awtmt.com/",
-        "url": "https://awtmt.com/articles/3787414"
+        "title": "英国《经济学人》：几乎无所不能的中国",
+        "time": "3小时前",
+        "source": "焦点新闻",
+        "url": "https://news.creaders.net/china/2026/12/04/3075324.html"
       },
       {
         "title": "富达全球视野｜上调美股配置观点，看好英国国债表现-12月月度观察",
@@ -876,7 +938,7 @@
       },
       {
         "title": "多家机构紧急调整预期！英国央行12月加息预期升温-市场参考",
-        "time": "15小时前",
+        "time": "16小时前",
         "source": "金十数据",
         "url": "https://xnews.jin10.com/details/236910"
       },
@@ -890,7 +952,7 @@
     "technology": [
       {
         "title": "AI熄火，全球资金涌向“旧经济”避险：英国富时100突破11000点创历史新高- 全天候科技",
-        "time": "2小时前",
+        "time": "3小时前",
         "source": "https://awtmt.com/",
         "url": "https://awtmt.com/articles/3787414"
       },
@@ -933,6 +995,12 @@
         "url": "https://www.epochtimes.com/gb/26/12/3/n14900229.htm/amp"
       },
       {
+        "title": "英国宣布制裁5企业 参与俄罗斯卫星系统研发",
+        "time": "1天前",
+        "source": "Newswav",
+        "url": "https://newswav.com/article/%E8%8B%B1%E5%9B%BD%E5%AE%A3%E5%B8%83%E5%88%B6%E8%A3%815%E4%BC%81%E4%B8%9A-%E5%8F%82%E4%B8%8E%E4%BF%84%E7%BD%97%E6%96%AF%E5%8D%AB%E6%98%9F%E7%B3%BB%E7%BB%9F%E7%A0%94%E5%8F%91-A2612_wGA1qX"
+      },
+      {
         "title": "阻燃3D打印聚合物市场展望2035：安全法规驱动增长 - 新闻和统计",
         "time": "1天前",
         "source": "IndexBox",
@@ -943,28 +1011,22 @@
         "time": "1天前",
         "source": "Vietnam.vn",
         "url": "https://www.vietnam.vn/zh-cn/anh-mang-loat-cong-nghe-radar-quang-dien-tu-va-chong-uav-den-trien-lam-quoc-phong-2026"
-      },
-      {
-        "title": "英国制裁5家俄罗斯版“星链”开发企业: 国际 : 财经日报",
-        "time": "1天前",
-        "source": "재경일보",
-        "url": "https://news.jkn.co.kr/editions/chinese/post/1143103"
       }
     ],
     "_intensity": {
-      "politics": 43,
+      "politics": 42,
       "military": 42,
-      "economy": 43,
-      "technology": 55,
+      "economy": 41,
+      "technology": 54,
       "aviation": 6
     }
   },
   "France": {
-    "_meta": "2026-12-05 12:35 · 自动抓取",
+    "_meta": "2026-12-05 12:45 · 自动抓取",
     "politics": [
       {
         "title": "法国报纸摘要 - 费加罗报：法国对与境内中国秘密警察站有关的四名华人发出驱逐令",
-        "time": "15小时前",
+        "time": "16小时前",
         "source": "RFI",
         "url": "https://www.baidu.com/s?wd=%E6%B3%95%E5%9B%BD%E6%8A%A5%E7%BA%B8%E6%91%98%E8%A6%81%20-%20%E8%B4%B9%E5%8A%A0%E7%BD%97%E6%8A%A5%EF%BC%9A%E6%B3%95%E5%9B%BD%E5%AF%B9%E4%B8%8E%E5%A2%83%E5%86%85%E4%B8%AD%E5%9B%BD%E7%A7%98%E5%AF%86%E8%AD%A6%E5%AF%9F%E7%AB%99%E6%9C%89%E5%85%B3%E7%9A%84%E5%9B%9B%E5%90%8D%E5%8D%8E%E4%BA%BA%E5%8F%91%E5%87%BA%E9%A9%B1%E9%80%90%E4%BB%A4"
       },
@@ -996,7 +1058,7 @@
     "military": [
       {
         "title": "中国：从工业霸主到军事霸主",
-        "time": "7小时前",
+        "time": "8小时前",
         "source": "RFI",
         "url": "https://www.baidu.com/s?wd=%E4%B8%AD%E5%9B%BD%EF%BC%9A%E4%BB%8E%E5%B7%A5%E4%B8%9A%E9%9C%B8%E4%B8%BB%E5%88%B0%E5%86%9B%E4%BA%8B%E9%9C%B8%E4%B8%BB"
       },
@@ -1052,7 +1114,7 @@
       },
       {
         "title": "拉加德当选世界经济论坛下一任主席 欧洲央行将提前迎来换帅",
-        "time": "5小时前",
+        "time": "6小时前",
         "source": "财联社电报",
         "url": "https://m.cls.cn/detail/2553686"
       }
@@ -1066,13 +1128,13 @@
       },
       {
         "title": "法国报纸摘要 - 费加罗报：法国对与境内中国秘密警察站有关的四名华人发出驱逐令",
-        "time": "15小时前",
+        "time": "16小时前",
         "source": "RFI",
         "url": "https://www.baidu.com/s?wd=%E6%B3%95%E5%9B%BD%E6%8A%A5%E7%BA%B8%E6%91%98%E8%A6%81%20-%20%E8%B4%B9%E5%8A%A0%E7%BD%97%E6%8A%A5%EF%BC%9A%E6%B3%95%E5%9B%BD%E5%AF%B9%E4%B8%8E%E5%A2%83%E5%86%85%E4%B8%AD%E5%9B%BD%E7%A7%98%E5%AF%86%E8%AD%A6%E5%AF%9F%E7%AB%99%E6%9C%89%E5%85%B3%E7%9A%84%E5%9B%9B%E5%90%8D%E5%8D%8E%E4%BA%BA%E5%8F%91%E5%87%BA%E9%A9%B1%E9%80%90%E4%BB%A4"
       },
       {
         "title": "深交所：法特迪科技创业板IPO审核状态变更为提交注册_公司新闻_财经",
-        "time": "20小时前",
+        "time": "21小时前",
         "source": "证券之星",
         "url": "https://wap.stockstar.com/detail/IG2026120400023362"
       },
@@ -1124,17 +1186,17 @@
     "_intensity": {
       "politics": 46,
       "military": 41,
-      "economy": 42,
-      "technology": 49,
-      "aviation": 14
+      "economy": 41,
+      "technology": 50,
+      "aviation": 15
     }
   },
   "India": {
-    "_meta": "2026-12-05 12:35 · 自动抓取",
+    "_meta": "2026-12-05 12:45 · 自动抓取",
     "politics": [
       {
         "title": "印度重划选区，莫迪受益？",
-        "time": "3小时前",
+        "time": "4小时前",
         "source": "京报网",
         "url": "https://news.bjd.com.cn/2026/12/05/12055391.shtml"
       },
@@ -1190,7 +1252,7 @@
       },
       {
         "title": "菲印举行联合防务合作委员会会议 深化海上与军工合作",
-        "time": "20小时前",
+        "time": "21小时前",
         "source": "东盟头条",
         "url": "https://www.aseantop.com/post/36220"
       }
@@ -1203,16 +1265,16 @@
         "url": "https://user.guancha.cn/main/content?id=1780232"
       },
       {
-        "title": "印度通胀突破6%阈值！央行一次性加息50个基点超预期",
-        "time": "22小时前",
-        "source": "财联社",
-        "url": "https://www.cls.cn/detail/2552987"
-      },
-      {
         "title": "印度制造喊十几年，GDP排第六！追赶中国的雄心遇挫，难题一大堆",
         "time": "4小时前",
         "source": "Sohu",
         "url": "https://m.sohu.com/a/1110630080_122656950?scm=10001.325_13-325_13.0.0-0-0-0-0.5_1334"
+      },
+      {
+        "title": "印度通胀突破6%阈值！央行一次性加息50个基点超预期",
+        "time": "22小时前",
+        "source": "财联社",
+        "url": "https://www.cls.cn/detail/2552987"
       },
       {
         "title": "印度央行上调基准利率50个基点",
@@ -1262,7 +1324,7 @@
     "aviation": [
       {
         "title": "The ePlane Company：城市空中交通| 达索系统",
-        "time": "21小时前",
+        "time": "22小时前",
         "source": "Dassault Systèmes",
         "url": "https://www.3ds.com/zh-hans/insights/customer-stories/the-eplane-company-urban-air-mobility"
       },
@@ -1280,7 +1342,7 @@
       },
       {
         "title": "Dhaksha：农业无人机| 客户案例- 达索系统",
-        "time": "21小时前",
+        "time": "22小时前",
         "source": "Dassault Systèmes",
         "url": "https://www.3ds.com/zh-hans/insights/customer-stories/dhaksha-agricultural-drones"
       },
@@ -1292,15 +1354,15 @@
       }
     ],
     "_intensity": {
-      "politics": 30,
-      "military": 12,
-      "economy": 42,
-      "technology": 38,
+      "politics": 31,
+      "military": 13,
+      "economy": 43,
+      "technology": 39,
       "aviation": 8
     }
   },
   "South Korea": {
-    "_meta": "2026-12-05 12:35 · 自动抓取",
+    "_meta": "2026-12-05 12:45 · 自动抓取",
     "politics": [
       {
         "title": "尹锡悦二审刑期骤降",
@@ -1335,10 +1397,10 @@
     ],
     "military": [
       {
-        "title": "金正恩：韩国推进拥有核潜艇，军事演习极端恶化局势…最敌对国家",
-        "time": "16小时前",
+        "title": "可传输信息的中国网联汽车，管制出入军事设施",
+        "time": "15小时前",
         "source": "朝鮮日報中文版",
-        "url": "https://cnnews.chosun.com/client/news/viw.asp?nNewsNumb=20260664956&cate=c01&mcate=m1001"
+        "url": "https://cnnews.chosun.com/client/news/viw.asp?nNewsNumb=20261265779&cate=&mcate="
       },
       {
         "title": "韩国前总统尹锡悦涉朝无人机案 二审改判23年",
@@ -1356,7 +1418,7 @@
         "title": "“韩国无人机在朝鲜坠落，军事机密也被泄露”，尹锡悦被判23年",
         "time": "18小时前",
         "source": "Sohu",
-        "url": "https://m.sohu.com/a/1110451499_114988?scm=10001.198_14-198_14_exp.0.0-0-0-0-0."
+        "url": "https://www.sohu.com/a/1110451499_114988"
       },
       {
         "title": "韓國前總統尹錫悅二審被判刑23年",
@@ -1368,7 +1430,7 @@
     "economy": [
       {
         "title": "美股抛售风险外溢：韩国与挪威资产损失首当其冲，全球经济拖累整体可控",
-        "time": "6小时前",
+        "time": "7小时前",
         "source": "富途牛牛",
         "url": "https://news.futunn.com/post/1006553892/spillover-risks-from-us-equity-sell-off-south-korean-and"
       },
@@ -1392,7 +1454,7 @@
       },
       {
         "title": "韩政府2027年将投入39.4万亿韩元用于研发 着力培育量子等未来新兴产业",
-        "time": "22小时前",
+        "time": "23小时前",
         "source": "Korea.net",
         "url": "https://chinese.korea.net/NewsFocus/Policies/view?articleId=304037"
       }
@@ -1405,12 +1467,6 @@
         "url": "https://m.sohu.com/a/1110574267_130887?scm=10001.325_13-325_13.0.0-0-0-0-0.5_1334"
       },
       {
-        "title": "亚太主要股指下挫，韩国存储双雄大跳水，软银抹去超15%涨幅，A股网络安全、量子科技概念多股涨停",
-        "time": "23小时前",
-        "source": "同花顺财经",
-        "url": "http://stock.10jqka.com.cn/20261204/c682543194.shtml"
-      },
-      {
         "title": "中国资本瞄准韩国高科技企业 韩中投资合作迎来新机遇",
         "time": "20小时前",
         "source": "亚洲日报",
@@ -1418,7 +1474,7 @@
       },
       {
         "title": "韩国综指两次熔断，全球主要资产突然跳水，金银油齐跌，加密货币近33万人爆仓",
-        "time": "21小时前",
+        "time": "22小时前",
         "source": "21财经",
         "url": "https://www.21jingji.com/article/20261204/herald/f79307a33e364e5bd1463573aa611445.html"
       },
@@ -1427,6 +1483,12 @@
         "time": "1天前",
         "source": "北京大学新闻网",
         "url": "https://news.pku.edu.cn/info/7921/3345051.htm"
+      },
+      {
+        "title": "美国品牌、中国制造！上海产特斯拉Model Y力压现代起亚成韩国销冠",
+        "time": "20小时前",
+        "source": "驱动之家",
+        "url": "https://news.mydrivers.com/1/1170/1170925.htm"
       }
     ],
     "aviation": [
@@ -1438,7 +1500,7 @@
       },
       {
         "title": "韩政府2027年将投入39.4万亿韩元用于研发 着力培育量子等未来新兴产业",
-        "time": "22小时前",
+        "time": "23小时前",
         "source": "Korea.net",
         "url": "https://chinese.korea.net/NewsFocus/Policies/view?articleId=304037"
       },
@@ -1456,7 +1518,7 @@
       },
       {
         "title": "庆尚南道居民出行更快更便捷，畅行全国……4条核心线路纳入国家铁路网规划 - 阿视亚经济",
-        "time": "23小时前",
+        "time": "1天前",
         "source": "아시아경제",
         "url": "https://view.asiae.co.kr/cn/article/2026120413384334584"
       }
@@ -1465,12 +1527,12 @@
       "politics": 58,
       "military": 44,
       "economy": 48,
-      "technology": 43,
+      "technology": 45,
       "aviation": 13
     }
   },
   "Ukraine": {
-    "_meta": "2026-12-05 12:35 · 自动抓取",
+    "_meta": "2026-12-05 12:45 · 自动抓取",
     "politics": [
       {
         "title": "德国最新民意调查显示 民众对援助乌克兰支持力度下降 萨安州可能选出选择党主席令人不安",
@@ -1485,22 +1547,22 @@
         "url": "https://m.sohu.com/a/1110502642_656058?scm=10001.325_13-325_13.0.0-0-0-0-0.5_1334"
       },
       {
-        "title": "乌克兰是否已经兵力不足？",
-        "time": "10小时前",
-        "source": "DW.com",
-        "url": "https://www.baidu.com/s?wd=%E4%B9%8C%E5%85%8B%E5%85%B0%E6%98%AF%E5%90%A6%E5%B7%B2%E7%BB%8F%E5%85%B5%E5%8A%9B%E4%B8%8D%E8%B6%B3%EF%BC%9F"
-      },
-      {
-        "title": "欧洲代表将通话讨论乌克兰重建，俄方邀请英法德赴莫斯科|冯德莱恩|威特科夫|特朗普|库什纳|普京|欧盟|乌克兰_新浪新闻",
-        "time": "11小时前",
-        "source": "新浪网",
-        "url": "https://www.sina.cn/news/detail/5372572423425553.html"
+        "title": "德国将向乌克兰提供新型防空系统",
+        "time": "1天前",
+        "source": "RFI",
+        "url": "https://www.baidu.com/s?wd=%E5%BE%B7%E5%9B%BD%E5%B0%86%E5%90%91%E4%B9%8C%E5%85%8B%E5%85%B0%E6%8F%90%E4%BE%9B%E6%96%B0%E5%9E%8B%E9%98%B2%E7%A9%BA%E7%B3%BB%E7%BB%9F"
       },
       {
         "title": "俄罗斯袭乌克兰酿24死 德国大使馆遭波及",
         "time": "21小时前",
         "source": "SWI swissinfo.ch",
         "url": "https://www.swissinfo.ch/chi/%E4%BF%84%E7%BD%97%E6%96%AF%E8%A2%AD%E4%B9%8C%E5%85%8B%E5%85%B0%E9%85%BF24%E6%AD%BB%E3%80%80%E5%BE%B7%E5%9B%BD%E5%A4%A7%E4%BD%BF%E9%A6%86%E9%81%AD%E6%B3%A2%E5%8F%8A/92479211"
+      },
+      {
+        "title": "欧洲代表将通话讨论乌克兰重建，俄方邀请英法德赴莫斯科|冯德莱恩|威特科夫|特朗普|库什纳|普京|欧盟|乌克兰_新浪新闻",
+        "time": "11小时前",
+        "source": "新浪网",
+        "url": "https://www.sina.cn/news/detail/5372572423425553.html"
       }
     ],
     "military": [
@@ -1555,16 +1617,16 @@
         "url": "https://www.baidu.com/s?wd=%E4%B9%8C%E6%AD%A3%E5%8A%AA%E5%8A%9B%E9%81%BF%E5%85%8D%E5%86%9C%E4%BA%A7%E5%93%81%E5%87%BA%E5%8F%A3%E2%80%9C%E7%81%BE%E9%9A%BE%E6%80%A7%E2%80%9D%E4%B8%8B%E6%BB%91"
       },
       {
-        "title": "梅洛尼对俄态度一夜大变，佩斯科夫回应不简单，乌克兰怕啥来啥？",
-        "time": "5小时前",
-        "source": "新浪网",
-        "url": "https://k.sina.com.cn/article_7879923854_1d5ae188e02001y7ct.html"
-      },
-      {
         "title": "支持率从58% 降至49%，美国民众对援乌态度发生了什么|芝加哥全球事务委员会|美国民众|乌克兰_新浪新闻",
-        "time": "7小时前",
+        "time": "8小时前",
         "source": "新浪网",
         "url": "https://www.sina.cn/news/detail/5372623430352954.html"
+      },
+      {
+        "title": "经合组织上调2026年全球经济增速预期至3.2%",
+        "time": "18小时前",
+        "source": "凤凰网",
+        "url": "https://feng.ifeng.com/c/8yaMxaBm4Lw"
       }
     ],
     "technology": [
@@ -1581,10 +1643,10 @@
         "url": "https://www.baidu.com/s?wd=%E4%B8%AD%E5%9B%BD%E7%AE%A1%E5%88%B6%E5%85%88%E8%BF%9B%E6%9C%BA%E5%99%A8%E4%BA%BA%E5%87%BA%E5%8F%A3%20%E5%8C%97%E4%BA%AC%E8%83%BD%E5%90%A6%E8%8E%B7%E5%BE%97%E7%BB%A7%E7%A8%80%E5%9C%9F%E4%B9%8B%E5%90%8E%E7%9A%84%E7%A7%91%E6%8A%80%E7%AD%B9%E7%A0%81%EF%BC%9F"
       },
       {
-        "title": "美团等入股月比特科技公司",
-        "time": "19小时前",
+        "title": "剂泰科技-P(07666)12月4日斥资789万港元回购110万股",
+        "time": "14小时前",
         "source": "凤凰网",
-        "url": "https://feng.ifeng.com/c/8yaHaSfQRj7"
+        "url": "https://feng.ifeng.com/c/8yadtok8GtK"
       },
       {
         "title": "俄军袭击乌克兰首都购物中心 造成4人丧命",
@@ -1601,15 +1663,15 @@
     ],
     "aviation": [],
     "_intensity": {
-      "politics": 42,
-      "military": 56,
+      "politics": 41,
+      "military": 54,
       "economy": 48,
-      "technology": 45,
+      "technology": 46,
       "aviation": 0
     }
   },
   "Israel": {
-    "_meta": "2026-12-05 12:35 · 自动抓取",
+    "_meta": "2026-12-05 12:45 · 自动抓取",
     "politics": [
       {
         "title": "艾森科特距离权力更近一步：这将给以色列和该地区带来哪些变化？",
@@ -1618,20 +1680,20 @@
         "url": "https://www.al-monitor.com/zh-hans/originals/2026/12/aisenketejuliquanligengjinyibuzhejianggeiyiseliehegaidequdailainaxiebianhua"
       },
       {
+        "title": "以色列组阁有人“反水”，内塔尼亚胡会“翻盘”吗？丨夜观天下",
+        "time": "17小时前",
+        "source": "四川在线",
+        "url": "https://focus.scol.com.cn/ygtx/202612/83368741.html"
+      },
+      {
         "title": "12月5日：72小时组阁大限逼近，以色列政坛再陷碎片化死局，艾森科特盟友突然翻脸",
         "time": "6小时前",
         "source": "Sohu",
         "url": "https://m.sohu.com/a/1110603160_121481640?scm=10001.325_13-325_13.0.0-0-0-0-0.5_1334"
       },
       {
-        "title": "以色列组阁有人“反水”，内塔尼亚胡会“翻盘”吗？丨夜观天下",
-        "time": "16小时前",
-        "source": "四川在线",
-        "url": "https://focus.scol.com.cn/ygtx/202612/83368741.html"
-      },
-      {
         "title": "中东局势出现了新变化丨欣析天下",
-        "time": "12小时前",
+        "time": "13小时前",
         "source": "QQ News",
         "url": "https://news.qq.com/rain/a/20261204A0DGE200"
       },
@@ -1650,12 +1712,6 @@
         "url": "https://www.baidu.com/s?wd=%E7%89%B9%E6%9C%97%E6%99%AE%E6%80%BB%E7%BB%9F%E8%A1%A8%E7%A4%BA%EF%BC%8C%E6%94%AF%E6%8C%81%E4%BB%A5%E8%89%B2%E5%88%97%E6%81%A2%E5%A4%8D%E5%AF%B9%E4%BC%8A%E6%9C%97%E7%9A%84%E6%89%93%E5%87%BB"
       },
       {
-        "title": "以军称在叙南部打死多名武装人员，重申不撤出“安全区”",
-        "time": "13小时前",
-        "source": "京报网",
-        "url": "https://xinwen.bjd.com.cn/content/s6b12d9e5e4b0e42f8f03bc39.html"
-      },
-      {
         "title": "美以伊局势：特朗普称以色列换政府后，美国先观望是否再打伊朗；佩泽希齐扬仍坚持和平解决争端",
         "time": "6小时前",
         "source": "Sohu",
@@ -1668,8 +1724,14 @@
         "url": "https://www.sina.cn/news/detail/5372710664274179.html"
       },
       {
+        "title": "70%土地划成无人区——对加沙200万人的慢性绞杀何时休？",
+        "time": "39分钟前",
+        "source": "乌有之乡网刊",
+        "url": "https://www.wyzxwk.com/Article/yulun/2026/12/539227.html"
+      },
+      {
         "title": "國際穩定部隊60天內將進駐加沙 聚焦去軍事化",
-        "time": "13小时前",
+        "time": "14小时前",
         "source": "大紀元",
         "url": "https://www.epochtimes.com/gb/26/12/4/n14900975.htm"
       }
@@ -1683,7 +1745,7 @@
       },
       {
         "title": "70%土地划成无人区——对加沙200万人的慢性绞杀何时休？",
-        "time": "30分钟前",
+        "time": "39分钟前",
         "source": "乌有之乡网刊",
         "url": "https://www.wyzxwk.com/Article/yulun/2026/12/539227.html"
       },
@@ -1764,29 +1826,23 @@
         "url": "https://mh2.in-en.com/html/h2-2447661.shtml"
       },
       {
-        "title": "新浪网·",
-        "time": "19小时前",
-        "source": "新浪网",
-        "url": "https://www.sina.cn/news/detail/5372449928774454.html"
+        "title": "不往伊朗扔导弹，以色列一口气掏出3款新防御装备，这笔账算得太不一样了",
+        "time": "1天前",
+        "source": "Sohu",
+        "url": "https://m.sohu.com/a/1109883755_122581269?scm=10001.325_13-325_13.0.0-0-0-0-0.5_1334"
       }
     ],
     "_intensity": {
-      "politics": 43,
-      "military": 49,
-      "economy": 38,
-      "technology": 34,
-      "aviation": 13
+      "politics": 41,
+      "military": 47,
+      "economy": 39,
+      "technology": 35,
+      "aviation": 14
     }
   },
   "Iran": {
-    "_meta": "2026-12-05 12:35 · 自动抓取",
+    "_meta": "2026-12-05 12:45 · 自动抓取",
     "politics": [
-      {
-        "title": "“伊朗最高领袖#哈梅内伊安然无恙 ”已听取局势简报，其政治顾问“严重”受伤",
-        "time": "6小时前",
-        "source": "Sohu",
-        "url": "https://m.sohu.com/a/903999391_162522/?pvid=000115_3w_a&scm=10001.8085_13-8085_13.0.0-0-0-0-0.0"
-      },
       {
         "title": "特朗普称伊朗战争带来的政治代价微不足道，暗示可能爆发全面战争",
         "time": "1小时前",
@@ -1797,7 +1853,7 @@
         "title": "美伊战争：美国真的陷入的又一个战争泥潭吗？",
         "time": "8小时前",
         "source": "中美印象",
-        "url": "https://zmyx.net/is-us-in-the-iran-war-quagmire/"
+        "url": "https://zmyx.info/is-us-in-the-iran-war-quagmire/"
       },
       {
         "title": "英伟达A800据报被用于训练一中国卫星AI模型 伊朗用该卫星监视美军设施",
@@ -1810,6 +1866,12 @@
         "time": "9小时前",
         "source": "新浪网",
         "url": "https://www.sina.cn/news/detail/5372603749631020.html"
+      },
+      {
+        "title": "特朗普对伊朗态度有变后，万斯承认共和党失民心，2028还剩几成胜算？",
+        "time": "23小时前",
+        "source": "Sohu",
+        "url": "https://m.sohu.com/a/1110280028_121752853?scm=10001.325_13-325_13.0.0-0-0-0-0.5_1334"
       }
     ],
     "military": [
@@ -1858,12 +1920,6 @@
         "url": "https://m.sohu.com/a/1110459439_115239?scm=10001.325_13-325_13.0.0-0-0-0-0.5_1334"
       },
       {
-        "title": "美国务卿：目前无需重启对伊打击 经济战已造成毁灭性影响",
-        "time": "1天前",
-        "source": "财联社电报",
-        "url": "https://m.cls.cn/detail/2552029"
-      },
-      {
         "title": "伊朗外交部：本国有权采取措施反击美国海上封锁",
         "time": "5小时前",
         "source": "凤凰网",
@@ -1874,6 +1930,12 @@
         "time": "20小时前",
         "source": "华尔街日报中文网",
         "url": "https://www.baidu.com/s?wd=%E4%BC%8A%E6%9C%97%E5%91%BD%E8%BF%90%E6%82%AC%E4%BA%8E%E4%B8%80%E7%BA%BF%E7%9A%8448%E5%B0%8F%E6%97%B6"
+      },
+      {
+        "title": "美財長：百日經濟封鎖 伊朗石油貿易已停擺",
+        "time": "1天前",
+        "source": "大紀元",
+        "url": "https://www.epochtimes.com/gb/26/12/3/n14900047.htm"
       }
     ],
     "technology": [
@@ -1922,6 +1984,12 @@
         "url": "https://mil.ifeng.com/c/8yYpm7bdd8O"
       },
       {
+        "title": "本周早些时候，一架俄罗斯空军战斗机在梁赞州撞上了一栋俄罗斯公寓楼。 据报道，多人伤亡。 ​",
+        "time": "5小时前",
+        "source": "新浪网",
+        "url": "https://www.sina.cn/news/detail/5372664501503700.html"
+      },
+      {
         "title": "不往伊朗扔导弹，以色列一口气掏出3款新防御装备，这笔账算得太不一样了",
         "time": "1天前",
         "source": "Sohu",
@@ -1932,24 +2000,18 @@
         "time": "1天前",
         "source": "腾讯新闻",
         "url": "https://news.qq.com/rain/a/20261203A0BH4X00"
-      },
-      {
-        "title": "巴西航空业纾困：卢拉下令提供5.397亿美元信贷额度并减税 - 新闻和统计",
-        "time": "1天前",
-        "source": "IndexBox",
-        "url": "https://www.indexbox.io/zh-hans/blog/brazils-lula-signs-executive-order-backing-airlines-with-up-to-5397-million-in-financing/"
       }
     ],
     "_intensity": {
-      "politics": 44,
+      "politics": 43,
       "military": 48,
-      "economy": 38,
+      "economy": 36,
       "technology": 41,
-      "aviation": 7
+      "aviation": 8
     }
   },
   "Turkey": {
-    "_meta": "2026-12-05 12:35 · 自动抓取",
+    "_meta": "2026-12-05 12:45 · 自动抓取",
     "politics": [
       {
         "title": "叙利亚驻土耳其大使馆关闭14年后重新开放",
@@ -2002,16 +2064,16 @@
         "url": "https://www.dahecube.com/live/904305.html"
       },
       {
-        "title": "土耳其就叙利亚军人在沙特事故中遇难表示哀悼",
-        "time": "21小时前",
-        "source": "TRT中文",
-        "url": "https://www.trtzhongwen.com/article/978eeaa0a209"
-      },
-      {
         "title": "特朗普向土耳其递出橄榄枝，S-400面临转手，俄罗斯要吃亏？",
         "time": "1天前",
         "source": "新浪网",
         "url": "https://k.sina.com.cn/article_7295511708_1b2d8ac9c02001dyez.html"
+      },
+      {
+        "title": "土耳其就叙利亚军人在沙特事故中遇难表示哀悼",
+        "time": "21小时前",
+        "source": "TRT中文",
+        "url": "https://www.trtzhongwen.com/article/978eeaa0a209"
       }
     ],
     "economy": [
@@ -2049,7 +2111,7 @@
     "technology": [
       {
         "title": "华为将在土耳其举办全球创新产品发布会，阔折叠Pura X Max首次出海",
-        "time": "43分钟前",
+        "time": "52分钟前",
         "source": "新浪网",
         "url": "https://k.sina.com.cn/article_5953190046_162d6789e06703yqqt.html"
       },
@@ -2096,42 +2158,24 @@
         "time": "15小时前",
         "source": "IndexBox",
         "url": "https://www.indexbox.io/zh-hans/blog/yttria-stabilized-zirconia-coatings-market-forecast-to-2035-driven-by-aerospace-thermal-barrier-demand/"
-      },
-      {
-        "title": "大比例100式坦克模型亮相中国航展陆军展区",
-        "time": "1天前",
-        "source": "腾讯新闻",
-        "url": "https://news.qq.com/rain/a/20261203A0C1VE00"
-      },
-      {
-        "title": "苏丹军方警告称埃塞俄比亚阿姆哈拉地区有人准备袭击加达里夫州",
-        "time": "14小时前",
-        "source": "Envanter Medya",
-        "url": "https://envantermedya.com/zh/sudan-army-gedaref-ethiopia-amhara-attack-warning-zh/"
       }
     ],
     "_intensity": {
       "politics": 39,
-      "military": 29,
-      "economy": 29,
-      "technology": 17,
-      "aviation": 5
+      "military": 27,
+      "economy": 28,
+      "technology": 16,
+      "aviation": 3
     }
   },
   "Saudi Arabia": {
-    "_meta": "2026-12-05 12:35 · 自动抓取",
+    "_meta": "2026-12-05 12:45 · 自动抓取",
     "politics": [
       {
         "title": "沙特与胡塞武装为何难以停火",
         "time": "1天前",
         "source": "中国新闻网",
         "url": "https://www.chinanews.com.cn/gj/2026/12-03/10741926.shtml"
-      },
-      {
-        "title": "胡塞弃510亿赔款？巴基斯坦出兵中东",
-        "time": "1小时前",
-        "source": "新浪网",
-        "url": "https://k.sina.com.cn/article_7879924057_1d5ae195904001utm7.html"
       },
       {
         "title": "胡塞武装攻城略地，68岁沙特老将上阵“救火”",
@@ -2150,6 +2194,12 @@
         "time": "1天前",
         "source": "京报网",
         "url": "https://news.bjd.com.cn/2026/12/04/12053956.shtml"
+      },
+      {
+        "title": "【环时深度】战火难熄，沙特和胡塞武装怎么结的仇",
+        "time": "1天前",
+        "source": "新浪财经",
+        "url": "https://finance.sina.com.cn/roll/2026-12-04/doc-inkaxhpp1916729.shtml"
       }
     ],
     "military": [
@@ -2186,22 +2236,16 @@
     ],
     "economy": [
       {
-        "title": "沙特阿拉伯的非石油经济显示出紧张迹象",
-        "time": "1天前",
-        "source": "Sohu",
-        "url": "https://m.sohu.com/a/1110118818_121175516?scm=10001.325_13-325_13.0.0-0-0-0-0.5_1334"
-      },
-      {
         "title": "中东困局下的海湾经济：今年整体萎缩4%，港口与管道投资升温",
         "time": "1天前",
         "source": "财联社",
         "url": "https://www.cls.cn/detail/2551540"
       },
       {
-        "title": "沙特阿拉伯与印度尼西亚瞄准2.4万亿美元全球清真市场",
-        "time": "4小时前",
-        "source": "IDNFinancials",
-        "url": "https://www.idnfinancials.com/cn/news/72735/%E6%B2%99%E7%89%B9%E9%98%BF%E6%8B%89%E4%BC%AF%E4%B8%8E%E5%8D%B0%E5%BA%A6%E5%B0%BC%E8%A5%BF%E4%BA%9A%E7%9E%84%E5%87%862-4%E4%B8%87%E4%BA%BF%E7%BE%8E%E5%85%83%E5%85%A8%E7%90%83%E6%B8%85%E7%9C%9F%E5%B8%82%E5%9C%BA"
+        "title": "沙特阿拉伯的非石油经济显示出紧张迹象",
+        "time": "1天前",
+        "source": "Sohu",
+        "url": "https://m.sohu.com/a/1110118818_121175516?scm=10001.325_13-325_13.0.0-0-0-0-0.5_1334"
       },
       {
         "title": "驻吉达总领事杨易接受沙特《半岛报》专访",
@@ -2210,13 +2254,25 @@
         "url": "http://www.chinaarabcf.org/zagx/zgsd/202612/t20261203_12072664.htm"
       },
       {
-        "title": "沙特非油经济扩张放缓，PMI 降至52.3_汇市观察",
+        "title": "沙特阿拉伯与印度尼西亚瞄准2.4万亿美元全球清真市场",
+        "time": "4小时前",
+        "source": "IDNFinancials",
+        "url": "https://www.idnfinancials.com/cn/news/72735/%E6%B2%99%E7%89%B9%E9%98%BF%E6%8B%89%E4%BC%AF%E4%B8%8E%E5%8D%B0%E5%BA%A6%E5%B0%BC%E8%A5%BF%E4%BA%9A%E7%9E%84%E5%87%862-4%E4%B8%87%E4%BA%BF%E7%BE%8E%E5%85%83%E5%85%A8%E7%90%83%E6%B8%85%E7%9C%9F%E5%B8%82%E5%9C%BA"
+      },
+      {
+        "title": "沙特投资部长率百人代表团到访印尼 欲加强与亚洲的合作",
         "time": "1天前",
-        "source": "中金在线外汇",
-        "url": "http://forex.cnfol.com/jingjiyaowen/20261203/32438956.shtml"
+        "source": "财新",
+        "url": "https://companies.caixin.com/m/2026-12-03/102511495.html"
       }
     ],
     "technology": [
+      {
+        "title": "突发，霍尔木兹海峡，油轮爆炸；沙特首都传出爆炸声，居民收到警报；基辅遭袭致1死12伤；国际油价下跌；钟睒睒捐赠100亿元股份｜每经早参",
+        "time": "4小时前",
+        "source": "www.mrjjxw.com",
+        "url": "https://www.mrjjxw.com/articles/2026-12-05/4669252.html"
+      },
       {
         "title": "匠心铸能·湖南火电奋进“十五五”⑦｜湖南火电海外项目如何经得起国际业主验收",
         "time": "13小时前",
@@ -2240,12 +2296,6 @@
         "time": "1天前",
         "source": "同花顺财经",
         "url": "http://news.10jqka.com.cn/20261203/c682513017.shtml"
-      },
-      {
-        "title": "沙特内政部科技应用——提升生活质量的重要支柱",
-        "time": "1天前",
-        "source": "وكالة الأنباء السعودية",
-        "url": "https://www.spa.gov.sa/zh/N2742277"
       }
     ],
     "aviation": [
@@ -2257,15 +2307,15 @@
       }
     ],
     "_intensity": {
-      "politics": 32,
-      "military": 24,
+      "politics": 31,
+      "military": 23,
       "economy": 42,
       "technology": 25,
       "aviation": 1
     }
   },
   "Brazil": {
-    "_meta": "2026-12-05 12:35 · 自动抓取",
+    "_meta": "2026-12-05 12:45 · 自动抓取",
     "politics": [
       {
         "title": "拉斐尔·泽尔贝托：美国紧盯中国在巴西一举一动，中企须防被“借题发挥”",
@@ -2275,7 +2325,7 @@
       },
       {
         "title": "拉斐尔·泽尔贝托：美国紧盯中国在巴西一举一动，中企须防被“借题发挥”",
-        "time": "22小时前",
+        "time": "23小时前",
         "source": "观察者网",
         "url": "https://www.guancha.cn/RafaelZerbetto/2026_12_04_911047.shtml"
       },
@@ -2339,7 +2389,7 @@
       },
       {
         "title": "拉斐尔·泽尔贝托：美国紧盯中国在巴西一举一动，中企须防被“借题发挥”",
-        "time": "22小时前",
+        "time": "23小时前",
         "source": "观察者网",
         "url": "https://www.guancha.cn/RafaelZerbetto/2026_12_04_911047.shtml"
       },
@@ -2385,7 +2435,7 @@
         "title": "全球淡水与耕地资源排名，巴西与印度居首",
         "time": "2小时前",
         "source": "风闻",
-        "url": "https://user.guancha.cn/main/content?id=1784269&comments-container"
+        "url": "https://user.guancha.cn/main/content?id=1784269"
       }
     ],
     "aviation": [
@@ -2421,15 +2471,15 @@
       }
     ],
     "_intensity": {
-      "politics": 20,
+      "politics": 21,
       "military": 4,
-      "economy": 44,
-      "technology": 43,
+      "economy": 45,
+      "technology": 44,
       "aviation": 8
     }
   },
   "Australia": {
-    "_meta": "2026-12-05 12:35 · 自动抓取",
+    "_meta": "2026-12-05 12:45 · 自动抓取",
     "politics": [
       {
         "title": "涉培训中国军方飞行员的前美军海军陆战队员引渡行动被叫停",
@@ -2451,7 +2501,7 @@
       },
       {
         "title": "前工党党魁：维州工党已变成“斯大林式组织”",
-        "time": "1小时前",
+        "time": "2小时前",
         "source": "澳洲",
         "url": "https://vct.news/australia/%E5%89%8D%E5%B7%A5%E5%85%9A%E5%85%9A%E9%AD%81-%E7%BB%B4%E5%B7%9E%E5%B7%A5%E5%85%9A%E5%B7%B2%E5%8F%98%E6%88%90-%E6%96%AF%E5%A4%A7%E6%9E%97%E5%BC%8F%E7%BB%84%E7%BB%87"
       },
@@ -2528,10 +2578,16 @@
     ],
     "technology": [
       {
-        "title": "农业科技何以“全流程自动化”？极飞科技在AIE电子展探寻变革",
+        "title": "涉培训中国军方飞行员的前美军海军陆战队员引渡行动被叫停",
+        "time": "19小时前",
+        "source": "RFI",
+        "url": "https://www.baidu.com/s?wd=%E6%B6%89%E5%9F%B9%E8%AE%AD%E4%B8%AD%E5%9B%BD%E5%86%9B%E6%96%B9%E9%A3%9E%E8%A1%8C%E5%91%98%E7%9A%84%E5%89%8D%E7%BE%8E%E5%86%9B%E6%B5%B7%E5%86%9B%E9%99%86%E6%88%98%E9%98%9F%E5%91%98%E5%BC%95%E6%B8%A1%E8%A1%8C%E5%8A%A8%E8%A2%AB%E5%8F%AB%E5%81%9C"
+      },
+      {
+        "title": "南方财经全媒体集团 郑康喜 2026-12-04 20:25:02",
         "time": "16小时前",
-        "source": "21财经",
-        "url": "https://www.21jingji.com/article/20261204/herald/84ccbdb14046a767370a28e26c7d7f22.html"
+        "source": "南方财经",
+        "url": "https://www.sfccn.com/2026/12-4/4NMDE0NzNfMjMyODA4Ng.html"
       },
       {
         "title": "上观星光、下感磁场，小夜蛾怀揣两种罗盘导航|科普园地",
@@ -2540,16 +2596,10 @@
         "url": "https://www.stdaily.com/web/gdxw/2026-12/04/content_623831.html"
       },
       {
-        "title": "涉培训中国军方飞行员的前美军海军陆战队员引渡行动被叫停",
-        "time": "19小时前",
-        "source": "RFI",
-        "url": "https://www.baidu.com/s?wd=%E6%B6%89%E5%9F%B9%E8%AE%AD%E4%B8%AD%E5%9B%BD%E5%86%9B%E6%96%B9%E9%A3%9E%E8%A1%8C%E5%91%98%E7%9A%84%E5%89%8D%E7%BE%8E%E5%86%9B%E6%B5%B7%E5%86%9B%E9%99%86%E6%88%98%E9%98%9F%E5%91%98%E5%BC%95%E6%B8%A1%E8%A1%8C%E5%8A%A8%E8%A2%AB%E5%8F%AB%E5%81%9C"
-      },
-      {
-        "title": "Zenith Minerals更新西澳大利亚州黄金资源量至470,000盎司",
-        "time": "9小时前",
+        "title": "Macallum New Energy称西澳大利亚州天然气豁免政策助力勘探项目，股价上涨3%",
+        "time": "15小时前",
         "source": "Moomoo",
-        "url": "https://www.moomoo.com/hans/news/post/1006656719/zenith-minerals-updates-gold-resource-in-western-australia-to-470000?futusource=news_newspage_recommend"
+        "url": "https://www.moomoo.com/hans/news/post/1006644506/macallum-new-energy-says-western-australia-gas-exemption-supports-exploration?futusource=news_newspage_recommend"
       },
       {
         "title": "年逾六旬澳大利亚女患者在沪成功微创心脏换瓣",
@@ -2560,19 +2610,19 @@
     ],
     "aviation": [],
     "_intensity": {
-      "politics": 36,
+      "politics": 38,
       "military": 6,
-      "economy": 47,
-      "technology": 26,
+      "economy": 46,
+      "technology": 29,
       "aviation": 0
     }
   },
   "Canada": {
-    "_meta": "2026-12-05 12:35 · 自动抓取",
+    "_meta": "2026-12-05 12:45 · 自动抓取",
     "politics": [
       {
         "title": "从5处增至约18处：加拿大议员披露中国海外警务站扩张，国会再查跨国镇压",
-        "time": "7小时前",
+        "time": "8小时前",
         "source": "chinafocus.news",
         "url": "https://chinafocus.news/article/%E4%BB%8E5%E5%A4%84%E5%A2%9E%E8%87%B3%E7%BA%A618%E5%A4%84-%E5%8A%A0%E6%8B%BF%E5%A4%A7%E8%AE%AE%E5%91%98%E6%8A%AB%E9%9C%B2%E4%B8%AD%E5%9B%BD%E6%B5%B7%E5%A4%96%E8%AD%A6%E5%8A%A1%E7%AB%99%E6%89%A9%E5%BC%A0-%E5%9B%BD%E4%BC%9A%E5%86%8D%E6%9F%A5%E8%B7%A8%E5%9B%BD%E9%95%87%E5%8E%8B-mx9gbsp5"
       },
@@ -2609,6 +2659,12 @@
         "url": "https://www.orcarouter.ai/zh-CN/blog/2026-11-25-canada-nexcol-export-permit-breach"
       },
       {
+        "title": "美国新版北极战略草案遭到不少欧洲国家私下吐槽。文件要求加拿大英国等盟友加大北极方向安全投入，同时计划升级阿拉斯加与格陵兰岛军事设施，把北极打造成美方对外投射军力的关键支点。欧洲官员认为美方的行文姿态强势，像是在直接给盟友分派任务。美加丹",
+        "time": "2小时前",
+        "source": "新浪网",
+        "url": "https://www.sina.cn/news/detail/5372708088450403.html"
+      },
+      {
         "title": "“美国优先”给盟友添新堵",
         "time": "1天前",
         "source": "新浪网",
@@ -2625,12 +2681,6 @@
         "time": "1天前",
         "source": "中国评论",
         "url": "https://bj.crntt.com/doc/7_0_107264530_1.html"
-      },
-      {
-        "title": "美国北极战略转向",
-        "time": "1天前",
-        "source": "Sohu",
-        "url": "https://m.sohu.com/a/1110243697_120127064?scm=10001.325_13-325_13.0.0-0-0-0-0.5_1334"
       }
     ],
     "economy": [
@@ -2648,7 +2698,7 @@
       },
       {
         "title": "加拿大启动净零排放行动议程",
-        "time": "22小时前",
+        "time": "23小时前",
         "source": "信网",
         "url": "http://www.qdxin.cn/world/2026/398423.html"
       },
@@ -2667,22 +2717,10 @@
     ],
     "technology": [
       {
-        "title": "加拿大帝国商业银行：拟发行300亿美元证券",
-        "time": "7小时前",
-        "source": "大河财立方",
-        "url": "https://www.dahecube.com/live/904314.html"
-      },
-      {
         "title": "加拿大Kanata拟申报千万吨级LNG国家重大项目",
         "time": "3小时前",
         "source": "维度网",
         "url": "https://www.wedoany.com/shortnews/535516.html"
-      },
-      {
-        "title": "SHOPLINE Payments正式上线加拿大主体",
-        "time": "1天前",
-        "source": "移动支付网",
-        "url": "https://www.mpaypass.com.cn/news/202612/04103621.html"
       },
       {
         "title": "新易盛、长鑫科技、中际旭创、华胜天成、兆易创新，成交额均超百亿元！",
@@ -2691,10 +2729,22 @@
         "url": "https://www.21jingji.com/article/20261204/herald/badd863436493d32d235502e81f9cecb.html"
       },
       {
+        "title": "SHOPLINE Payments正式上线加拿大主体",
+        "time": "1天前",
+        "source": "移动支付网",
+        "url": "https://www.mpaypass.com.cn/news/202612/04103621.html"
+      },
+      {
         "title": "东风汽车加拿大官网正式上线：展示岚图等多款车型",
         "time": "23小时前",
         "source": "汽车之家",
         "url": "https://chejiahao.m.autohome.com.cn/info/25971350"
+      },
+      {
+        "title": "加拿大帝国商业银行：拟发行300亿美元证券",
+        "time": "7小时前",
+        "source": "大河财立方",
+        "url": "https://www.dahecube.com/live/904314.html"
       }
     ],
     "aviation": [
@@ -2731,14 +2781,14 @@
     ],
     "_intensity": {
       "politics": 32,
-      "military": 12,
+      "military": 13,
       "economy": 44,
-      "technology": 31,
+      "technology": 29,
       "aviation": 5
     }
   },
   "Italy": {
-    "_meta": "2026-12-05 12:35 · 自动抓取",
+    "_meta": "2026-12-05 12:45 · 自动抓取",
     "politics": [
       {
         "title": "梅洛尼在罗马接待勒庞并设午宴，欧洲右翼欲为明年选举定议程",
@@ -2792,7 +2842,7 @@
       },
       {
         "title": "泽连斯基这次闯下大祸，铁杆盟友被彻底激怒，主动向俄罗斯示好",
-        "time": "20小时前",
+        "time": "21小时前",
         "source": "新浪网",
         "url": "https://k.sina.com.cn/article_1403915120_53ae0b7002001icox.html"
       },
@@ -2829,10 +2879,10 @@
         "url": "https://m.sohu.com/a/1110487204_115362?scm=10001.325_13-325_13.0.0-0-0-0-0.5_1334"
       },
       {
-        "title": "中国创新动能激发了全球发展新潜力丨读懂中国",
-        "time": "1天前",
-        "source": "广州日报新花城",
-        "url": "https://huacheng.gz-cmc.com/pages/2026/12/04/cb73595ac1f240f08f68ecb09544b6c9.html"
+        "title": "意大利10月外出就餐支出下降1.2%",
+        "time": "9小时前",
+        "source": "Vinetur",
+        "url": "https://www.vinetur.com/cn/20261204112636/spending-on-dining-out-in-italy-fell-12-in-october.html"
       }
     ],
     "technology": [
@@ -2843,14 +2893,8 @@
         "url": "https://www.sipac.gov.cn/szgyyq/mtjj/202612/3c95c4649f5a4d048c5effcf45cc2a0d.shtml"
       },
       {
-        "title": "宁德时代再获大单，创业板电池ETF华宝（158078）标的指数收跌5.84%，估值低于历史98%以上区间",
-        "time": "16小时前",
-        "source": "新浪财经_金融信息服务商",
-        "url": "https://finance.sina.cn/fund/etf/2026-12-04/detail-inkayizp5235952.d.html?vt=4&cid=76568&node_id=76568"
-      },
-      {
         "title": "中广亮相西班牙“Genera & Matelec”展，以热泵科技书写欧洲市场新篇章",
-        "time": "22小时前",
+        "time": "23小时前",
         "source": "产业在线",
         "url": "http://www.chinaiol.com/News/Content/202612/23_70066.html"
       },
@@ -2861,10 +2905,16 @@
         "url": "https://www.wedoany.com/shortnews/534096.html"
       },
       {
-        "title": "摆脱AI科技依赖 Z世代改用“非智能手机” - 国际 - 国际拼盘",
-        "time": "5小时前",
-        "source": "Sin Chew Daily",
-        "url": "https://www.sinchew.com.my/news/20261205/international/8153799"
+        "title": "移动支付网早报12.4：多个支付平台被AI攻击，两家企业设AI管理岗",
+        "time": "1天前",
+        "source": "移动支付网",
+        "url": "https://www.mpaypass.com.cn/news/202612/03181715.html"
+      },
+      {
+        "title": "宁德时代再获大单，创业板电池ETF华宝（158078）标的指数收跌5.84%，估值低于历史98%以上区间",
+        "time": "17小时前",
+        "source": "新浪财经_金融信息服务商",
+        "url": "https://finance.sina.cn/fund/etf/2026-12-04/detail-inkayizp5235952.d.html?vt=4&cid=76568&node_id=76568"
       }
     ],
     "aviation": [
@@ -2878,45 +2928,14 @@
     "_intensity": {
       "politics": 56,
       "military": 8,
-      "economy": 47,
-      "technology": 35,
+      "economy": 46,
+      "technology": 37,
       "aviation": 1
     }
   },
   "Spain": {
-    "_meta": "2026-12-05 12:35 · 自动抓取",
-    "politics": [
-      {
-        "title": "【专访】西学者加列戈谈新政府对华政策：将由人民党主导西中两国务实合作有望延续-欧时大参–欧时网",
-        "time": "1天前",
-        "source": "欧洲时报",
-        "url": "https://www.oushinet.com/static/content/europe/spain/2026-12-03/1578232156085729038.html"
-      },
-      {
-        "title": "桑切斯下台——马德里左翼谢幕与欧洲改良主义的黄昏",
-        "time": "16小时前",
-        "source": "乌有之乡网刊",
-        "url": "https://www.wyzxwk.com/Article/shidai/2026/12/539157.html"
-      },
-      {
-        "title": "看好文｜胡逸山：西班牙政局与团结政府",
-        "time": "53分钟前",
-        "source": "China Press",
-        "url": "https://www.chinapress.com.my/20261205/%E7%9C%8B%E5%A5%BD%E6%96%87%EF%BD%9C%E8%83%A1%E9%80%B8%E5%B1%B1%EF%BC%9A%E8%A5%BF%E7%8F%AD%E7%89%99%E6%94%BF%E5%B1%80%E5%9B%A2%E7%BB%93%E6%94%BF%E5%BA%9C/"
-      },
-      {
-        "title": "观察｜从13国执政到仅剩三席：欧洲中左翼经历了什么？",
-        "time": "1天前",
-        "source": "ThePaper.cn",
-        "url": "https://www.thepaper.cn/newsDetail_forward_34615996"
-      },
-      {
-        "title": "地球局|选举年将至，西班牙政坛“右转”对欧洲意味着什么",
-        "time": "1天前",
-        "source": "Sohu",
-        "url": "https://m.sohu.com/a/1110174322_121218495?scm=10001.325_13-325_13.0.0-0-0-0-0.5_1334"
-      }
-    ],
+    "_meta": "2026-12-05 12:45 · 自动抓取",
+    "politics": [],
     "military": [
       {
         "title": "西班牙华侨义乌国际商贸城“秀刀工”偶遇粉丝 愿做中西文化交流桥梁",
@@ -2937,16 +2956,16 @@
         "url": "https://www.sina.cn/news/detail/5372178351784377.html"
       },
       {
-        "title": "“亲自下场”拦截俄导弹？北约未达共识",
-        "time": "1天前",
-        "source": "Sohu",
-        "url": "https://m.sohu.com/a/1110110667_121443915?scm=10001.325_13-325_13.0.0-0-0-0-0.5_1334"
-      },
-      {
         "title": "欧洲投资银行和五家公共开发银行正准备在欧洲防务基础设施领域投资5亿欧元",
         "time": "14小时前",
         "source": "Informat.ro",
         "url": "https://informat.ro/zh/economy-zh/eib-and-five-eu-banks-to-invest-eur500-million-in-defence-151061-zh"
+      },
+      {
+        "title": "“亲自下场”拦截俄导弹？北约未达共识",
+        "time": "1天前",
+        "source": "Sohu",
+        "url": "https://m.sohu.com/a/1110110667_121443915?scm=10001.325_13-325_13.0.0-0-0-0-0.5_1334"
       }
     ],
     "economy": [
@@ -2976,7 +2995,7 @@
       },
       {
         "title": "德外长访华前夕，德驻台代表强调德台关系不受中国左右",
-        "time": "13小时前",
+        "time": "14小时前",
         "source": "美国之音",
         "url": "https://www.baidu.com/s?wd=%E5%BE%B7%E5%A4%96%E9%95%BF%E8%AE%BF%E5%8D%8E%E5%89%8D%E5%A4%95%EF%BC%8C%E5%BE%B7%E9%A9%BB%E5%8F%B0%E4%BB%A3%E8%A1%A8%E5%BC%BA%E8%B0%83%E5%BE%B7%E5%8F%B0%E5%85%B3%E7%B3%BB%E4%B8%8D%E5%8F%97%E4%B8%AD%E5%9B%BD%E5%B7%A6%E5%8F%B3"
       }
@@ -2990,7 +3009,7 @@
       },
       {
         "title": "中广亮相西班牙“Genera & Matelec”展，以热泵科技书写欧洲市场新篇章",
-        "time": "22小时前",
+        "time": "23小时前",
         "source": "产业在线",
         "url": "http://www.chinaiol.com/News/Content/202612/23_70066.html"
       },
@@ -3002,7 +3021,7 @@
       },
       {
         "title": "世界杯同款科技！西甲芯片吹掉西人进球，一个月前毕巴因误差获点",
-        "time": "6小时前",
+        "time": "7小时前",
         "source": "直播吧",
         "url": "http://m.zhibo8.com/news/web/zuqiu/2026-12-05/6b1330fd6769bnative.htm"
       },
@@ -3015,7 +3034,7 @@
     ],
     "aviation": [],
     "_intensity": {
-      "politics": 33,
+      "politics": 0,
       "military": 6,
       "economy": 42,
       "technology": 26,
@@ -3023,7 +3042,7 @@
     }
   },
   "Mexico": {
-    "_meta": "2026-12-05 12:35 · 自动抓取",
+    "_meta": "2026-12-05 12:45 · 自动抓取",
     "politics": [
       {
         "title": "在亚洲收获共鸣的“平民派”总统——辛鲍姆",
@@ -3051,7 +3070,7 @@
       },
       {
         "title": "托拉尔巴：圣安提内努拉吉遗址是世界十大考古遗址之一。",
-        "time": "13小时前",
+        "time": "14小时前",
         "source": "L'Unione Sarda",
         "url": "https://www.unionesarda.it/%E6%89%98%E6%8B%89%E5%B0%94%E5%B7%B4%E5%9C%A3%E5%AE%89%E6%8F%90%E5%86%85%E5%8A%AA%E6%8B%89%E5%90%89%E9%81%97%E5%9D%80%E6%98%AF%E4%B8%96%E7%95%8C%E5%8D%81%E5%A4%A7%E8%80%83%E5%8F%A4%E9%81%97%E5%9D%80%E4%B9%8B%E4%B8%80-gtf7uvl2"
       }
@@ -3090,10 +3109,10 @@
     ],
     "economy": [
       {
-        "title": "墨西哥发布《2026-2040年航空政策》,时隔25年多首次更新,含六大支柱、22项目标和51项战略",
-        "time": "11小时前",
-        "source": "Avi-Go",
-        "url": "https://avi-go.com/news/articles/3a5c4134cad5a34d3a58d81ba73b9be1?lang=zh"
+        "title": "12月5日有色金属早班车",
+        "time": "6小时前",
+        "source": "Cnal.com",
+        "url": "https://news.cnal.com/2026/12-04/1796377758673366.shtml"
       },
       {
         "title": "【环球财经】墨西哥总统：比索近期波动不会对墨西哥经济构成重大影响",
@@ -3102,10 +3121,10 @@
         "url": "https://finance.sina.com.cn/money/bond/2026-12-03/doc-inkavyty6256610.shtml?froms=ggmp"
       },
       {
-        "title": "巴克莱：预计墨西哥经济2026年增长2.1%，2027年增长2.3%。",
-        "time": "13小时前",
-        "source": "新浪网",
-        "url": "https://wap.cj.sina.cn/7x24/5259878"
+        "title": "打击官匪勾结 墨西哥逮捕4名市长",
+        "time": "21小时前",
+        "source": "新华网",
+        "url": "https://www.news.cn/world/20261204/37d9f972c83e44169574e09aceb8ca6e/c.html"
       },
       {
         "title": "在亚洲收获共鸣的“平民派”总统——辛鲍姆",
@@ -3114,13 +3133,19 @@
         "url": "https://cn.nikkei.com/politicsaeconomy/politicsasociety/64990-2026-12-04-14-40-27.html"
       },
       {
-        "title": "弗拉门戈有意邀请雅尔迪内执教_足球新闻",
-        "time": "10小时前",
-        "source": "懂球帝",
-        "url": "https://m.dongqiudi.com/xinwen/334940"
+        "title": "巴克莱：预计墨西哥经济2026年增长2.1%，2027年增长2.3%。",
+        "time": "13小时前",
+        "source": "新浪网",
+        "url": "https://wap.cj.sina.cn/7x24/5259878"
       }
     ],
     "technology": [
+      {
+        "title": "BP拟向HR Sol出售墨西哥约170座加油站",
+        "time": "3小时前",
+        "source": "维度网",
+        "url": "https://www.wedoany.com/shortnews/535524.html"
+      },
       {
         "title": "环保天地 - SpaceX火箭爆炸污染环境 墨西哥称将向美国提出交涉",
         "time": "1天前",
@@ -3134,22 +3159,16 @@
         "url": "http://news.cnhubei.com/content/2026-12/03/content_20317627.html"
       },
       {
-        "title": "海里竟然也有鳄鱼！游客在墨西哥度假遭袭被咬掉2根手指",
-        "time": "1天前",
-        "source": "驱动之家",
-        "url": "https://news.mydrivers.com/1/1170/1170856.htm"
-      },
-      {
         "title": "墨西哥调整原住民语言研究方式",
         "time": "1天前",
         "source": "TV BRICS",
         "url": "https://tvbrics.com/cn/shows/mexico-changes-indigenous-language-research-methods/"
       },
       {
-        "title": "40元的耳机、200元的AI眼镜：义乌商品远渡拉美，不只是低价",
+        "title": "海里竟然也有鳄鱼！游客在墨西哥度假遭袭被咬掉2根手指",
         "time": "1天前",
-        "source": "21财经",
-        "url": "https://www.21jingji.com/article/20261203/herald/26ac99bf0ee5630599a2d29116cb202f.html"
+        "source": "驱动之家",
+        "url": "https://news.mydrivers.com/1/1170/1170856.htm"
       }
     ],
     "aviation": [
@@ -3175,7 +3194,7 @@
     }
   },
   "Indonesia": {
-    "_meta": "2026-12-05 12:35 · 自动抓取",
+    "_meta": "2026-12-05 12:45 · 自动抓取",
     "politics": [
       {
         "title": "2026年12月4日外交部发言人郭嘉昆主持例行记者会",
@@ -3191,7 +3210,7 @@
       },
       {
         "title": "巴布亚骚乱致60多人死亡：是什么引发了动荡，为何紧张局势持续存在",
-        "time": "16小时前",
+        "time": "17小时前",
         "source": "The Straits Times",
         "url": "https://www.straitstimes.com/zh-hans/asia/se-asia/over-60-dead-in-papua-riots-what-sparked-the-unrest-and-why-tensions-endure"
       },
@@ -3211,7 +3230,7 @@
     "military": [
       {
         "title": "德国探讨与印度尼西亚开展军事合作及军事装备合作",
-        "time": "15小时前",
+        "time": "16小时前",
         "source": "IDNFinancials",
         "url": "https://www.idnfinancials.com/cn/news/72708/%E5%BE%B7%E5%9B%BD%E6%8E%A2%E8%AE%A8%E4%B8%8E%E5%8D%B0%E5%BA%A6%E5%B0%BC%E8%A5%BF%E4%BA%9A%E5%BC%80%E5%B1%95%E5%86%9B%E4%BA%8B%E5%90%88%E4%BD%9C%E5%8F%8A%E5%86%9B%E4%BA%8B%E8%A3%85%E5%A4%87%E5%90%88%E4%BD%9C"
       },
@@ -3237,7 +3256,7 @@
       },
       {
         "title": "中国愿帮助印尼建设“新深圳”",
-        "time": "16小时前",
+        "time": "17小时前",
         "source": "Shangbao Indonesia",
         "url": "https://www.shangbaoindonesia.com/read/2026/12/04/science-technology-1796388091"
       },
@@ -3248,10 +3267,10 @@
         "url": "https://www.idnfinancials.com/cn/news/72735/%E6%B2%99%E7%89%B9%E9%98%BF%E6%8B%89%E4%BC%AF%E4%B8%8E%E5%8D%B0%E5%BA%A6%E5%B0%BC%E8%A5%BF%E4%BA%9A%E7%9E%84%E5%87%862-4%E4%B8%87%E4%BA%BF%E7%BE%8E%E5%85%83%E5%85%A8%E7%90%83%E6%B8%85%E7%9C%9F%E5%B8%82%E5%9C%BA"
       },
       {
-        "title": "对华最高加税40%！美国拟对包括中国在内14个经济体加征301关税！",
-        "time": "21小时前",
+        "title": "APEC后，印尼总统宣布：印尼要打造一个“新深圳”！",
+        "time": "17小时前",
         "source": "Sohu",
-        "url": "https://www.sohu.com/a/1110335565_121100645"
+        "url": "https://m.sohu.com/a/1110463758_675420?scm=10001.325_13-325_13.0.0-0-0-0-0.5_1334"
       }
     ],
     "technology": [
@@ -3321,13 +3340,13 @@
     "_intensity": {
       "politics": 10,
       "military": 2,
-      "economy": 57,
-      "technology": 10,
+      "economy": 56,
+      "technology": 11,
       "aviation": 5
     }
   },
   "Vietnam": {
-    "_meta": "2026-12-05 12:35 · 自动抓取",
+    "_meta": "2026-12-05 12:45 · 自动抓取",
     "politics": [
       {
         "title": "越南国家副主席武氏映春与乌拉圭副总统举行会谈",
@@ -3342,22 +3361,22 @@
         "url": "https://zh.vietnamplus.vn/article-post272067.vnp"
       },
       {
-        "title": "2027 APEC “越南年”：彰显越南外交地位与战略担当：彰显越南外交地位与战略担当",
-        "time": "3小时前",
-        "source": "Thông tấn xã Việt Nam (TTXVN)",
-        "url": "https://vietnam.vnanet.vn/chinese/tin-tuc/2027-apec-%E8%B6%8A%E5%8D%97%E5%B9%B4%EF%BC%9A%E5%BD%B0%E6%98%BE%E8%B6%8A%E5%8D%97%E5%A4%96%E4%BA%A4%E5%9C%B0%E4%BD%8D%E4%B8%8E%E6%88%98%E7%95%A5%E6%8B%85%E5%BD%93%EF%BC%9A%E5%BD%B0%E6%98%BE%E8%B6%8A%E5%8D%97%E5%A4%96%E4%BA%A4%E5%9C%B0%E4%BD%8D%E4%B8%8E%E6%88%98%E7%95%A5%E6%8B%85%E5%BD%93-480587.html"
-      },
-      {
         "title": "将越捷政治承诺转化为务实具体的合作项目",
         "time": "18小时前",
         "source": "cn.qdnd.vn",
         "url": "https://cn.qdnd.vn/cid-6153/7224/-639825"
       },
       {
-        "title": "外交部副部长黎氏秋姮：越南—白俄罗斯关系发展的四个新方向",
-        "time": "17小时前",
-        "source": "越南人民报网",
-        "url": "https://cn.nhandan.vn/article-post163779.html"
+        "title": "白俄罗斯与越南确定科技合作方向",
+        "time": "1天前",
+        "source": "白俄罗斯新闻",
+        "url": "https://chn.belta.by/politics/view/-49759-2026/"
+      },
+      {
+        "title": "特别政治艺术节目“祖国誓言”的总彩排。",
+        "time": "9小时前",
+        "source": "Vietnam.vn",
+        "url": "https://www.vietnam.vn/zh-cn/tong-duyet-chuong-trinh-nghe-thuat-chinh-luan-dac-biet-loi-the-non-song"
       }
     ],
     "military": [
@@ -3395,27 +3414,27 @@
     "economy": [
       {
         "title": "俄方犯难，日方跑路，越南2035年能用上核电吗？",
-        "time": "15小时前",
+        "time": "16小时前",
         "source": "观察者网",
         "url": "https://www.guancha.cn/GuoJi%C2%B7ZhanLue/2026_12_04_911133.shtml"
       },
       {
         "title": "越共中央总书记、国家主席苏林：科学成就，唯有惠及民生、改善生活，才算真正圆满。",
-        "time": "52分钟前",
+        "time": "1小时前",
         "source": "cn.baochinhphu.vn",
         "url": "https://cn.baochinhphu.vn/%E8%B6%8A%E5%85%B1%E4%B8%AD%E5%A4%AE%E6%80%BB%E4%B9%A6%E8%AE%B0%E5%9B%BD%E5%AE%B6%E4%B8%BB%E5%B8%AD%E8%8B%8F%E6%9E%97%E7%A7%91%E5%AD%A6%E6%88%90%E5%B0%B1%E5%94%AF%E6%9C%89%E6%83%A0%E5%8F%8A%E6%B0%91%E7%94%9F%E6%94%B9%E5%96%84%E7%94%9F%E6%B4%BB%E6%89%8D%E7%AE%97%E7%9C%9F%E6%AD%A3%E5%9C%86%E6%BB%A1-116261205104222602.htm"
-      },
-      {
-        "title": "从深圳到富国岛：越南积极筹备2027年APEC会议",
-        "time": "19小时前",
-        "source": "Vietnam+ (VietnamPlus)",
-        "url": "https://zh.vietnamplus.vn/article-post272105.vnp"
       },
       {
         "title": "跨国算力项目助力越南数字经济",
         "time": "1天前",
         "source": "见道网",
         "url": "https://www.seetao.com/details/285023.html"
+      },
+      {
+        "title": "从深圳到富国岛：越南积极筹备2027年APEC会议",
+        "time": "19小时前",
+        "source": "Vietnam+ (VietnamPlus)",
+        "url": "https://zh.vietnamplus.vn/article-post272105.vnp"
       },
       {
         "title": "越新工业园2.0可助越南实现经济目标 也为新加坡企业开拓发展空间",
@@ -3427,7 +3446,7 @@
     "technology": [
       {
         "title": "越南政府副总理胡国勇会见美国太空探索技术公司市场开发副总裁瑞安",
-        "time": "20小时前",
+        "time": "21小时前",
         "source": "Vietnam+ (VietnamPlus)",
         "url": "https://zh.vietnamplus.vn/article-post272097.vnp"
       },
@@ -3438,28 +3457,28 @@
         "url": "https://www.seetao.com/details/285023.html"
       },
       {
-        "title": "越南科技部和Vingroup集团将共同资助每位杰出的越南青年科学家，在其职业生涯的前三年内，资助金额最高可达150万美元。",
-        "time": "1小时前",
-        "source": "Vietnam.vn",
-        "url": "https://www.vietnam.vn/zh-cn/bo-kh-cn-va-vingroup-dong-tai-tro-toi-1-5-trieu-usd-cho-moi-nha-khoa-hoc-tre-viet-nam-xuat-sac-trong-3-nam-dau"
-      },
-      {
-        "title": "越南应用机器人技术推动工业发展",
-        "time": "15小时前",
-        "source": "Thông tấn xã Việt Nam (TTXVN)",
-        "url": "https://vietnam.vnanet.vn/chinese/print/%E8%B6%8A%E5%8D%97%E5%BA%94%E7%94%A8%E6%9C%BA%E5%99%A8%E4%BA%BA%E6%8A%80%E6%9C%AF%E6%8E%A8%E5%8A%A8%E5%B7%A5%E4%B8%9A%E5%8F%91%E5%B1%95-480424.html"
-      },
-      {
         "title": "广西携手越南谅山拓展跨境助残合作",
         "time": "1天前",
         "source": "Sohu",
         "url": "https://m.sohu.com/a/1109996639_123753?scm=10001.325_13-325_13.0.0-0-0-0-0.5_1334"
+      },
+      {
+        "title": "越南应用机器人技术推动工业发展",
+        "time": "16小时前",
+        "source": "Thông tấn xã Việt Nam (TTXVN)",
+        "url": "https://vietnam.vnanet.vn/chinese/print/%E8%B6%8A%E5%8D%97%E5%BA%94%E7%94%A8%E6%9C%BA%E5%99%A8%E4%BA%BA%E6%8A%80%E6%9C%AF%E6%8E%A8%E5%8A%A8%E5%B7%A5%E4%B8%9A%E5%8F%91%E5%B1%95-480424.html"
+      },
+      {
+        "title": "越南4.8亿美元Starmason数据中心开工",
+        "time": "1天前",
+        "source": "维度网",
+        "url": "https://www.wedoany.com/shortnews/534511.html"
       }
     ],
     "aviation": [
       {
         "title": "越南政府副总理胡国勇会见美国太空探索技术公司市场开发副总裁瑞安",
-        "time": "20小时前",
+        "time": "21小时前",
         "source": "Vietnam+ (VietnamPlus)",
         "url": "https://zh.vietnamplus.vn/article-post272097.vnp"
       },
@@ -3489,16 +3508,22 @@
       }
     ],
     "_intensity": {
-      "politics": 49,
+      "politics": 48,
       "military": 51,
-      "economy": 50,
+      "economy": 49,
       "technology": 75,
       "aviation": 10
     }
   },
   "Thailand": {
-    "_meta": "2026-12-05 12:35 · 自动抓取",
+    "_meta": "2026-12-05 12:45 · 自动抓取",
     "politics": [
+      {
+        "title": "泰国最大商业财团继承人意外身亡，年仅37岁",
+        "time": "1天前",
+        "source": "财联社",
+        "url": "https://www.cls.cn/detail/2549194"
+      },
       {
         "title": "泰国推出7项措施 加强外国游客安全保障 - 国际 - 即时国际",
         "time": "3小时前",
@@ -3506,40 +3531,34 @@
         "url": "https://www.sinchew.com.my/news/20261205/international/8155541"
       },
       {
+        "title": "外交部:希望美方停止将经贸问题政治化 | 外交部记者会实录（2026.12.3）",
+        "time": "1天前",
+        "source": "Sohu",
+        "url": "https://www.sohu.com/a/1109986260_656058?scm=10001.279_13-101000-0_922.0-0.0-0-0-0-0.a2_5X162X1532"
+      },
+      {
+        "title": "德国外长瓦德富尔将访问中国",
+        "time": "19小时前",
+        "source": "东盟头条",
+        "url": "https://www.aseantop.com/post/36232"
+      },
+      {
         "title": "泰越友谊历久弥坚 携手迈向和平繁荣新未来",
         "time": "1天前",
         "source": "越南人民报网",
         "url": "https://cn.nhandan.vn/article-post163723.html"
-      },
-      {
-        "title": "泰国购物中心枪击 1孕妇死亡1男童受伤",
-        "time": "1天前",
-        "source": "SWI swissinfo.ch",
-        "url": "https://www.swissinfo.ch/chi/%E6%B3%B0%E5%9B%BD%E8%B4%AD%E7%89%A9%E4%B8%AD%E5%BF%83%E6%9E%AA%E5%87%BB%E3%80%801%E5%AD%95%E5%A6%87%E6%AD%BB%E4%BA%A11%E7%94%B7%E7%AB%A5%E5%8F%97%E4%BC%A4/92482548"
-      },
-      {
-        "title": "领事司（外交部）代表团与泰国相关部门进行了合作。",
-        "time": "15小时前",
-        "source": "Vietnam.vn",
-        "url": "https://www.vietnam.vn/zh-cn/doan-cong-tac-cuc-lanh-su-bo-ngoai-giao-lam-viec-voi-cac-co-quan-chuc-nang-thai-lan"
-      },
-      {
-        "title": "泰国前总理涉冒犯君主二审无罪，走出法院当场表态：我没做错事",
-        "time": "1天前",
-        "source": "Sohu",
-        "url": "https://m.sohu.com/a/1109934470_122743705?scm=10001.325_13-325_13.0.0-0-0-0-0.5_1334"
       }
     ],
     "military": [
       {
         "title": "西方军事专家：“只有泰国知道，中国早已是世界最强超级大国了”",
-        "time": "58分钟前",
+        "time": "1小时前",
         "source": "新浪网",
         "url": "https://k.sina.com.cn/article_7879923847_1d5ae188702001lckr.html"
       },
       {
         "title": "早安!世界丨泰国发布七项措施保护外国游客安全；俄核科研机构弹药生产设施爆炸5人死亡",
-        "time": "3小时前",
+        "time": "4小时前",
         "source": "Sohu",
         "url": "https://m.sohu.com/a/1110667859_119778?scm=10001.325_13-325_13.0.0-0-0-0-0.5_1334"
       },
@@ -3550,16 +3569,16 @@
         "url": "https://www.chinanews.com.cn/cj/shipin/cns-d/2026/12-04/news1076796.shtml"
       },
       {
+        "title": "中美劝不住，泰柬越打越凶！洪森又打出旧招，这次泰国没上当",
+        "time": "6小时前",
+        "source": "Sohu",
+        "url": "https://m.sohu.com/a/964472019_121752853/?pvid=000115_3w_a&scm=10001.8085_13-8085_13.0.0-0-0-0-0.0"
+      },
+      {
         "title": "韩国前总统尹锡悦涉无人机案二审被判处有期徒刑23年",
         "time": "21小时前",
         "source": "东盟头条",
         "url": "https://www.aseantop.com/post/36224"
-      },
-      {
-        "title": "新浪网·",
-        "time": "1天前",
-        "source": "新浪网",
-        "url": "https://www.sina.cn/news/detail/5372358712100850.html"
       }
     ],
     "economy": [
@@ -3571,7 +3590,7 @@
       },
       {
         "title": "泰国总理阿努廷访问华侨大学",
-        "time": "18小时前",
+        "time": "19小时前",
         "source": "华侨大学",
         "url": "https://www.hqu.edu.cn/info/1067/734223.htm"
       },
@@ -3588,10 +3607,10 @@
         "url": "http://www.lmcchina.org/sbhz/202612/t20261204_12073429.html"
       },
       {
-        "title": "泰国挖掘人工智能增长潜力：扩大研发投入深化对华合作",
+        "title": "绽放：泰服入列联合国非物质文化遗产名录",
         "time": "1天前",
-        "source": "见道网",
-        "url": "https://www.seetao.com/details/285004.html"
+        "source": "Sohu",
+        "url": "https://m.sohu.com/a/1110161038_114986?scm=10001.325_13-325_13.0.0-0-0-0-0.5_1334"
       }
     ],
     "technology": [
@@ -3603,7 +3622,7 @@
       },
       {
         "title": "云鼎科技：接受泰德新能源1096万元抵债资产",
-        "time": "16小时前",
+        "time": "17小时前",
         "source": "东方财富网",
         "url": "https://wap.eastmoney.com/a/202612043947844215.html"
       },
@@ -3648,14 +3667,14 @@
     ],
     "_intensity": {
       "politics": 46,
-      "military": 14,
-      "economy": 58,
-      "technology": 49,
+      "military": 15,
+      "economy": 57,
+      "technology": 48,
       "aviation": 3
     }
   },
   "Pakistan": {
-    "_meta": "2026-12-05 12:35 · 自动抓取",
+    "_meta": "2026-12-05 12:45 · 自动抓取",
     "politics": [
       {
         "title": "胡塞弃510亿赔款？巴基斯坦出兵中东",
@@ -3793,19 +3812,19 @@
       }
     ],
     "_intensity": {
-      "politics": 20,
+      "politics": 23,
       "military": 31,
       "economy": 34,
-      "technology": 6,
+      "technology": 7,
       "aviation": 1
     }
   },
   "Egypt": {
-    "_meta": "2026-12-05 12:35 · 自动抓取",
+    "_meta": "2026-12-05 12:45 · 自动抓取",
     "politics": [
       {
         "title": "外交部长在表彰已故总统萨达特、授予美国国会金质奖章仪式上的讲话",
-        "time": "刚刚",
+        "time": "10分钟前",
         "source": "الهيئة العامة للاستعلامات",
         "url": "https://sis.gov.eg/zh/%E5%AA%92%E4%BD%93%E4%B8%AD%E5%BF%83/%E6%96%B0%E9%97%BB/%E5%A4%96%E4%BA%A4%E9%83%A8%E9%95%BF%E5%9C%A8%E8%A1%A8%E5%BD%B0%E5%B7%B2%E6%95%85%E6%80%BB%E7%BB%9F%E8%90%A8%E8%BE%BE%E7%89%B9-%E6%8E%88%E4%BA%88%E7%BE%8E%E5%9B%BD%E5%9B%BD%E4%BC%9A%E9%87%91%E8%B4%A8%E5%A5%96%E7%AB%A0%E4%BB%AA%E5%BC%8F%E4%B8%8A%E7%9A%84%E8%AE%B2%E8%AF%9D/"
       },
@@ -3817,21 +3836,21 @@
       },
       {
         "title": "70%土地划成无人区——对加沙200万人的慢性绞杀何时休？",
-        "time": "31分钟前",
+        "time": "40分钟前",
         "source": "乌有之乡网刊",
         "url": "https://www.wyzxwk.com/Article/yulun/2026/12/539227.html"
+      },
+      {
+        "title": "《习近平谈治国理政》第五卷阿拉伯文版埃及推介会在开罗举办",
+        "time": "1天前",
+        "source": "Beijing Review",
+        "url": "http://www.beijingreview.com.cn/shishi/202612/t20261203_800453081.html"
       },
       {
         "title": "阿联酋宣布退出美国、沙特、阿联酋、埃及“四方安全对话”机制，不再参与有关苏丹未来的任何讨论，即刻生效",
         "time": "1天前",
         "source": "新浪网",
         "url": "https://k.sina.com.cn/article_3881380517_e7592aa501901yr7i.html"
-      },
-      {
-        "title": "阿联酋宣布退出：已通知美国",
-        "time": "1天前",
-        "source": "凤凰网",
-        "url": "https://feng.ifeng.com/c/8yYXGpSaExk"
       }
     ],
     "military": [
@@ -3901,13 +3920,13 @@
     "technology": [
       {
         "title": "奉贤 | 【要闻】凤创谷科创基地科技人才驿站启幕，国际顶尖专家受聘助力美丽大健康产业",
-        "time": "20小时前",
+        "time": "21小时前",
         "source": "上海国际人才网",
         "url": "https://www.sh-italent.com/Article/202612/202612040006.shtml"
       },
       {
         "title": "小鹏GX圈粉中东精英，埃及经销商催交付",
-        "time": "10小时前",
+        "time": "11小时前",
         "source": "新浪网",
         "url": "https://k.sina.com.cn/article_7879924061_m1d5ae195d03301qyf4.html?from=auto"
       },
@@ -3924,10 +3943,10 @@
         "url": "https://tvbrics.com/cn/news/egypt-aims-to-boost-pharmaceutical-exports-to-3-billion-by-2030/"
       },
       {
-        "title": "埃及几乎不下雨，尼罗河三千万年为何不干？",
+        "title": "世界首富马斯克：没有文明能保证永远存在，中国也经历了兴衰，古巴比伦、埃及都已经消失",
         "time": "1天前",
-        "source": "news.qq.com",
-        "url": "https://news.qq.com/rain/a/20261203V0BWEP00"
+        "source": "腾讯新闻",
+        "url": "https://news.qq.com/rain/a/20261203A0A62K00"
       }
     ],
     "aviation": [
@@ -3941,25 +3960,19 @@
     "_intensity": {
       "politics": 13,
       "military": 12,
-      "economy": 21,
-      "technology": 7,
+      "economy": 23,
+      "technology": 8,
       "aviation": 1
     }
   },
   "South Africa": {
-    "_meta": "2026-12-05 12:35 · 自动抓取",
+    "_meta": "2026-12-05 12:45 · 自动抓取",
     "politics": [
       {
         "title": "德国商业银行：南非兰特升值空间有限，2027年中USD/ZAR或回落至16.50_热点追踪",
         "time": "1天前",
         "source": "证券之星",
         "url": "https://forex.stockstar.com/IG2026120300039857.shtml"
-      },
-      {
-        "title": "美国G20耍阴招！踢掉创始南非波兰混嘉宾 东道主毁了多边规矩",
-        "time": "1天前",
-        "source": "news.qq.com",
-        "url": "https://news.qq.com/rain/a/20261203V0CV6400"
       },
       {
         "title": "美国主办 G20 峰会！一张请柬分出亲疏！这桌饭早不是谁都能上桌",
@@ -4002,6 +4015,12 @@
         "url": "https://capetown.china-consulate.gov.cn/zlgxw/202612/t20261204_12073705.htm"
       },
       {
+        "title": "南非执政联盟矛盾升级 民主联盟威胁退出政府",
+        "time": "1天前",
+        "source": "凤凰网",
+        "url": "https://news.ifeng.com/c/8yZzIBIuJ2P"
+      },
+      {
         "title": "南非扩大内政部调查范围，SIU称发现涉嫌利用移民制度的宗教人员网络_南非_新闻",
         "time": "4小时前",
         "source": "华人头条",
@@ -4012,12 +4031,6 @@
         "time": "1天前",
         "source": "Mining Review Africa",
         "url": "https://www.miningreview.com/zh-CN/investment/funding-in-a-new-economic-reality-post-covid-19/"
-      },
-      {
-        "title": "南非汇市：兰特持稳，投资者权衡喜忧参半的当地经济信号",
-        "time": "1天前",
-        "source": "TradingView",
-        "url": "https://fr.tradingview.com/news/reuters.com,2026:newsml_L6S47E0VN:0/"
       }
     ],
     "technology": [
@@ -4054,15 +4067,15 @@
     ],
     "aviation": [],
     "_intensity": {
-      "politics": 5,
+      "politics": 4,
       "military": 1,
-      "economy": 22,
-      "technology": 13,
+      "economy": 23,
+      "technology": 12,
       "aviation": 0
     }
   },
   "Argentina": {
-    "_meta": "2026-12-05 12:35 · 自动抓取",
+    "_meta": "2026-12-05 12:45 · 自动抓取",
     "politics": [
       {
         "title": "“右翼政治与反政治：从卡洛斯·梅内姆到哈维尔·米莱”",
@@ -4183,7 +4196,7 @@
     }
   },
   "Poland": {
-    "_meta": "2026-12-05 12:35 · 自动抓取",
+    "_meta": "2026-12-05 12:45 · 自动抓取",
     "politics": [
       {
         "title": "中华人民共和国驻菲律宾共和国大使馆",
@@ -4198,16 +4211,16 @@
         "url": "https://www.shangbaoindonesia.com/read/2026/12/04/berita-luar-negeri-1796388532"
       },
       {
-        "title": "欧洲11国在波兰举行联合军演，为战后部署乌克兰做准备-市场参考",
-        "time": "19小时前",
-        "source": "金十数据",
-        "url": "https://xnews.jin10.com/details/235690"
-      },
-      {
         "title": "要闻解说 - 德国成近期第六个驻乌外交机构遭袭国家，波兰提议北约拦截俄导弹，美警告战争外溢",
         "time": "1天前",
         "source": "RFI",
         "url": "https://www.baidu.com/s?wd=%E8%A6%81%E9%97%BB%E8%A7%A3%E8%AF%B4%20-%20%E5%BE%B7%E5%9B%BD%E6%88%90%E8%BF%91%E6%9C%9F%E7%AC%AC%E5%85%AD%E4%B8%AA%E9%A9%BB%E4%B9%8C%E5%A4%96%E4%BA%A4%E6%9C%BA%E6%9E%84%E9%81%AD%E8%A2%AD%E5%9B%BD%E5%AE%B6%EF%BC%8C%E6%B3%A2%E5%85%B0%E6%8F%90%E8%AE%AE%E5%8C%97%E7%BA%A6%E6%8B%A6%E6%88%AA%E4%BF%84%E5%AF%BC%E5%BC%B9%EF%BC%8C%E7%BE%8E%E8%AD%A6%E5%91%8A%E6%88%98%E4%BA%89%E5%A4%96%E6%BA%A2"
+      },
+      {
+        "title": "欧洲11国在波兰举行联合军演，为战后部署乌克兰做准备-市场参考",
+        "time": "20小时前",
+        "source": "金十数据",
+        "url": "https://xnews.jin10.com/details/235690"
       },
       {
         "title": "波兰总理图斯克将访华，外交部介绍有关安排",
@@ -4262,16 +4275,16 @@
         "url": "https://m.sohu.com/a/1110601622_122407934?scm=10001.325_13-325_13.0.0-0-0-0-0.5_1334"
       },
       {
-        "title": "什切青波贡主席凯斯勒谈波兰联赛与莱万回归_足球新闻",
-        "time": "9小时前",
-        "source": "懂球帝",
-        "url": "https://m.dongqiudi.com/xinwen/335356"
-      },
-      {
         "title": "要闻解说 - 德国成近期第六个驻乌外交机构遭袭国家，波兰提议北约拦截俄导弹，美警告战争外溢",
         "time": "1天前",
         "source": "RFI",
         "url": "https://www.baidu.com/s?wd=%E8%A6%81%E9%97%BB%E8%A7%A3%E8%AF%B4%20-%20%E5%BE%B7%E5%9B%BD%E6%88%90%E8%BF%91%E6%9C%9F%E7%AC%AC%E5%85%AD%E4%B8%AA%E9%A9%BB%E4%B9%8C%E5%A4%96%E4%BA%A4%E6%9C%BA%E6%9E%84%E9%81%AD%E8%A2%AD%E5%9B%BD%E5%AE%B6%EF%BC%8C%E6%B3%A2%E5%85%B0%E6%8F%90%E8%AE%AE%E5%8C%97%E7%BA%A6%E6%8B%A6%E6%88%AA%E4%BF%84%E5%AF%BC%E5%BC%B9%EF%BC%8C%E7%BE%8E%E8%AD%A6%E5%91%8A%E6%88%98%E4%BA%89%E5%A4%96%E6%BA%A2"
+      },
+      {
+        "title": "什切青波贡主席凯斯勒谈波兰联赛与莱万回归_足球新闻",
+        "time": "9小时前",
+        "source": "懂球帝",
+        "url": "https://m.dongqiudi.com/xinwen/335356"
       },
       {
         "title": "波兰总理下周一访华",
@@ -4306,10 +4319,10 @@
         "url": "https://news.mydrivers.com/1/1171/1171009.htm"
       },
       {
-        "title": "[新闻直播间]外交部 促进科技和平利用与国际合作是人心所向",
-        "time": "20小时前",
-        "source": "央视网",
-        "url": "https://tv.cctv.com/2026/12/04/VIDESPVzmkRutPMCeLmiQ94T261204.shtml"
+        "title": "要闻解说 - 德国成近期第六个驻乌外交机构遭袭国家，波兰提议北约拦截俄导弹，美警告战争外溢",
+        "time": "1天前",
+        "source": "RFI",
+        "url": "https://www.baidu.com/s?wd=%E8%A6%81%E9%97%BB%E8%A7%A3%E8%AF%B4%20-%20%E5%BE%B7%E5%9B%BD%E6%88%90%E8%BF%91%E6%9C%9F%E7%AC%AC%E5%85%AD%E4%B8%AA%E9%A9%BB%E4%B9%8C%E5%A4%96%E4%BA%A4%E6%9C%BA%E6%9E%84%E9%81%AD%E8%A2%AD%E5%9B%BD%E5%AE%B6%EF%BC%8C%E6%B3%A2%E5%85%B0%E6%8F%90%E8%AE%AE%E5%8C%97%E7%BA%A6%E6%8B%A6%E6%88%AA%E4%BF%84%E5%AF%BC%E5%BC%B9%EF%BC%8C%E7%BE%8E%E8%AD%A6%E5%91%8A%E6%88%98%E4%BA%89%E5%A4%96%E6%BA%A2"
       }
     ],
     "aviation": [
@@ -4328,14 +4341,14 @@
     ],
     "_intensity": {
       "politics": 25,
-      "military": 42,
+      "military": 41,
       "economy": 28,
       "technology": 21,
       "aviation": 2
     }
   },
   "North Korea": {
-    "_meta": "2026-12-05 12:35 · 自动抓取",
+    "_meta": "2026-12-05 12:45 · 自动抓取",
     "politics": [
       {
         "title": "王沪宁陪同朝鲜劳动党总书记、国务委员长金正恩访问天津",
@@ -4376,16 +4389,16 @@
         "url": "https://www.zaobao.com.sg/news/world/story20261204-10105153"
       },
       {
-        "title": "金正恩：韩国推进拥有核潜艇，军事演习极端恶化局势…最敌对国家",
-        "time": "16小时前",
-        "source": "朝鮮日報中文版",
-        "url": "https://cnnews.chosun.com/client/news/viw.asp?nNewsNumb=20260664956&cate=c01&mcate=m1001"
-      },
-      {
         "title": "“韩国无人机在朝鲜坠落，军事机密也被泄露”，尹锡悦被判23年",
         "time": "18小时前",
         "source": "Sohu",
-        "url": "https://m.sohu.com/a/1110451499_114988?scm=10001.198_14-198_14_exp.0.0-0-0-0-0."
+        "url": "https://www.sohu.com/a/1110451499_114988"
+      },
+      {
+        "title": "姜信哲：“清除朝鲜地雷作战是坚决应对”，朝鲜：“侵犯领土哪怕1毫米将采取武力行动”",
+        "time": "13小时前",
+        "source": "朝鮮日報中文版",
+        "url": "https://cnnews.chosun.com/client/news/viw.asp?cate=C01&mcate=M1001&nNewsNumb=20261065489&nidx=65490"
       },
       {
         "title": "韓國前總統尹錫悅二審被判刑23年",
@@ -4446,6 +4459,12 @@
         "url": "https://www.baidu.com/s?wd=%E6%9C%9D%E9%B2%9C%E5%AE%98%E5%AA%92%EF%BC%9A%E9%87%91%E6%AD%A3%E6%81%A9%E8%AE%BF%E9%97%AE%E4%B8%AD%E5%9B%BD%E5%A4%A9%E6%B4%A5"
       },
       {
+        "title": "中国为何不正式承认平壤是一个拥有核武器的国家 ？",
+        "time": "1天前",
+        "source": "RFI",
+        "url": "https://www.baidu.com/s?wd=%E4%B8%AD%E5%9B%BD%E4%B8%BA%E4%BD%95%E4%B8%8D%E6%AD%A3%E5%BC%8F%E6%89%BF%E8%AE%A4%E5%B9%B3%E5%A3%A4%E6%98%AF%E4%B8%80%E4%B8%AA%E6%8B%A5%E6%9C%89%E6%A0%B8%E6%AD%A6%E5%99%A8%E7%9A%84%E5%9B%BD%E5%AE%B6%20%EF%BC%9F"
+      },
+      {
         "title": "加拿大警方突袭朝鲜笔记本电脑农场！住宅内藏多台电脑：屋主抽成20%",
         "time": "1天前",
         "source": "驱动之家",
@@ -4456,38 +4475,32 @@
         "time": "1天前",
         "source": "天津日报",
         "url": "https://epaper.tianjinwe.com/tjrb/html/2026-12/04/content_143078_4075951.htm"
-      },
-      {
-        "title": "中国为何不正式承认平壤是一个拥有核武器的国家 ？",
-        "time": "1天前",
-        "source": "RFI",
-        "url": "https://www.baidu.com/s?wd=%E4%B8%AD%E5%9B%BD%E4%B8%BA%E4%BD%95%E4%B8%8D%E6%AD%A3%E5%BC%8F%E6%89%BF%E8%AE%A4%E5%B9%B3%E5%A3%A4%E6%98%AF%E4%B8%80%E4%B8%AA%E6%8B%A5%E6%9C%89%E6%A0%B8%E6%AD%A6%E5%99%A8%E7%9A%84%E5%9B%BD%E5%AE%B6%20%EF%BC%9F"
       }
     ],
     "aviation": [
       {
         "title": "中国“航天英雄”也难逃肃清",
-        "time": "15小时前",
+        "time": "16小时前",
         "source": "朝鮮日報中文版",
         "url": "https://cnnews.chosun.com/client/news/viw.asp?cate=C01&mcate=M1002&nNewsNumb=20260464559&nidx=64560"
       },
       {
         "title": "新书速览",
-        "time": "20小时前",
+        "time": "21小时前",
         "source": "매일경제",
         "url": "https://www.mk.co.kr/cn/culture/12226312"
       }
     ],
     "_intensity": {
       "politics": 36,
-      "military": 50,
-      "economy": 48,
+      "military": 49,
+      "economy": 47,
       "technology": 23,
       "aviation": 2
     }
   },
   "Singapore": {
-    "_meta": "2026-12-05 12:35 · 自动抓取",
+    "_meta": "2026-12-05 12:45 · 自动抓取",
     "politics": [
       {
         "title": "王毅同卢森堡副首相兼外交大臣贝泰尔会谈",
@@ -4515,7 +4528,7 @@
       },
       {
         "title": "黄仁勋公开听证 美两党议员严词质疑辉达危害国安",
-        "time": "18小时前",
+        "time": "19小时前",
         "source": "DW.com",
         "url": "https://www.baidu.com/s?wd=%E9%BB%84%E4%BB%81%E5%8B%8B%E5%85%AC%E5%BC%80%E5%90%AC%E8%AF%81%20%E7%BE%8E%E4%B8%A4%E5%85%9A%E8%AE%AE%E5%91%98%E4%B8%A5%E8%AF%8D%E8%B4%A8%E7%96%91%E8%BE%89%E8%BE%BE%E5%8D%B1%E5%AE%B3%E5%9B%BD%E5%AE%89"
       }
@@ -4528,16 +4541,16 @@
         "url": "https://www.chinanews.com.cn/tp/hd2011/2026/12-04/1212597.shtml"
       },
       {
-        "title": "哦，新加坡人。 给新加坡加关税[呵呵] ​​​​ 顺便，美国对新加坡是顺差",
-        "time": "22小时前",
-        "source": "新浪网",
-        "url": "https://www.sina.cn/news/detail/5372407121972407.html"
-      },
-      {
         "title": "中国缩小与美军力差距，打破亚洲力量平衡并引发焦虑",
         "time": "15小时前",
         "source": "The Straits Times",
         "url": "https://www.straitstimes.com/zh-hans/asia/east-asia/china-closes-military-gap-with-us-upsetting-asias-power-balance-and-raising-anxiety"
+      },
+      {
+        "title": "哦，新加坡人。 给新加坡加关税[呵呵] ​​​​ 顺便，美国对新加坡是顺差",
+        "time": "22小时前",
+        "source": "新浪网",
+        "url": "https://www.sina.cn/news/detail/5372407121972407.html"
       },
       {
         "title": "美国在与伊朗的冲突中可能遭受比公开报道的更大的损失。",
@@ -4555,15 +4568,9 @@
     "economy": [
       {
         "title": "美国指公积金制度造成产能过剩 专家：过度储蓄抑制消费论站不住脚",
-        "time": "15小时前",
+        "time": "16小时前",
         "source": "联合早报",
         "url": "https://www.zaobao.com.sg/finance/singapore/story20261204-10104964"
-      },
-      {
-        "title": "越新工业园——越南新加坡经济合作的标志性项目",
-        "time": "1天前",
-        "source": "cn.baochinhphu.vn",
-        "url": "https://cn.baochinhphu.vn/%E8%B6%8A%E6%96%B0%E5%B7%A5%E4%B8%9A%E5%9B%AD%E8%B6%8A%E5%8D%97%E6%96%B0%E5%8A%A0%E5%9D%A1%E7%BB%8F%E6%B5%8E%E5%90%88%E4%BD%9C%E7%9A%84%E6%A0%87%E5%BF%97%E6%80%A7%E9%A1%B9%E7%9B%AE-116261204160243886.htm"
       },
       {
         "title": "美关税及晶片出口限制引关注 新马探讨联合应对策略",
@@ -4572,16 +4579,22 @@
         "url": "https://www.8world.com/singapore/sg-msia-retreat-presser-qna-3360941"
       },
       {
+        "title": "越新工业园——越南新加坡经济合作的标志性项目",
+        "time": "1天前",
+        "source": "cn.baochinhphu.vn",
+        "url": "https://cn.baochinhphu.vn/%E8%B6%8A%E6%96%B0%E5%B7%A5%E4%B8%9A%E5%9B%AD%E8%B6%8A%E5%8D%97%E6%96%B0%E5%8A%A0%E5%9D%A1%E7%BB%8F%E6%B5%8E%E5%90%88%E4%BD%9C%E7%9A%84%E6%A0%87%E5%BF%97%E6%80%A7%E9%A1%B9%E7%9B%AE-116261204160243886.htm"
+      },
+      {
+        "title": "中国影视出海，正在打开哪些新可能",
+        "time": "23小时前",
+        "source": "21财经",
+        "url": "https://www.21jingji.com/article/20261204/herald/b8bbf1d8c4e8246bdd81b2b0b13cb022.html"
+      },
+      {
         "title": "特种化学品专家Wevo新加坡生产基地正式投产",
         "time": "1天前",
         "source": "电子工程专辑EE Times China",
         "url": "https://www.eet-china.com/info/75930.html"
-      },
-      {
-        "title": "全球媒体聚焦 | 外媒和机构积极评价中国经济韧性与机遇",
-        "time": "1天前",
-        "source": "凤凰网",
-        "url": "https://news.ifeng.com/c/8ya9fxlFnMA"
       }
     ],
     "technology": [
@@ -4619,15 +4632,15 @@
     "aviation": [
       {
         "title": "半导体水资源争夺战也不怕……“废水净化率达99.999%”",
-        "time": "19小时前",
+        "time": "20小时前",
         "source": "매일경제",
         "url": "https://www.mk.co.kr/cn/business/12226431"
       }
     ],
     "_intensity": {
-      "politics": 36,
+      "politics": 35,
       "military": 8,
-      "economy": 46,
+      "economy": 45,
       "technology": 47,
       "aviation": 1
     }
