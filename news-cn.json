@@ -1,22 +1,22 @@
 {
-  "_generated": "2026-12-31T11:49:02+08:00",
+  "_generated": "2026-12-31T11:56:53+08:00",
   "_kind": "cn-provinces",
   "provinces": {
     "北京市": {
       "_intensity": 85,
-      "_meta": "2026-12-31 11:49 · 自动抓取",
+      "_meta": "2026-12-31 11:56 · 自动抓取",
       "items": [
         {
-          "title": "CBA常规赛：山西汾酒队胜北京控股队",
-          "time": "1小时前",
-          "source": "新华网",
-          "url": "http://www.news.cn/sports/20261231/5ac9da6433c84744a3bd804102275e0f/c.html"
-        },
-        {
           "title": "京冀首条跨省域城市轨道交通线路 北京地铁22号线开通",
-          "time": "2小时前",
+          "time": "3小时前",
           "source": "国务院国有资产监督管理委员会",
           "url": "http://wap.sasac.gov.cn/n2588025/n2588124/c36420748/content.html"
+        },
+        {
+          "title": "郑庆华同志任北京理工大学党委书记",
+          "time": "1小时前",
+          "source": "新华网",
+          "url": "https://www.news.cn/politics/20261231/00e762eb84444d939506774d3a791e2b/c.html"
         },
         {
           "title": "北京交通大学开展中马联合培养项目 服务马东铁建设",
@@ -31,6 +31,12 @@
           "url": "https://mobile.bjd.com.cn/pages/article/detail?id=s6b35839be4b039a8e2f575d8"
         },
         {
+          "title": "2026年北京国际陆港中欧班列开行量达到100列_中新社_北京分社",
+          "time": "14分钟前",
+          "source": "北京新闻",
+          "url": "http://www.bj.chinanews.com.cn/news/2026/1231/104404.html"
+        },
+        {
           "title": "我校老年大学课程入选2026年度北京市离退休干部精品课程",
           "time": "1小时前",
           "source": "对外经济贸易大学新闻网",
@@ -43,12 +49,6 @@
           "url": "https://news.pku.edu.cn/info/7921/3352581.htm"
         },
         {
-          "title": "郑庆华同志任北京理工大学党委书记",
-          "time": "1小时前",
-          "source": "新华网",
-          "url": "https://www.news.cn/politics/20261231/00e762eb84444d939506774d3a791e2b/c.html"
-        },
-        {
           "title": "直播预告｜北京日报京直播跨年24小时：美好2026·你好2027",
           "time": "2小时前",
           "source": "北京日报",
@@ -58,7 +58,7 @@
     },
     "天津市": {
       "_intensity": 53,
-      "_meta": "2026-12-31 11:49 · 自动抓取",
+      "_meta": "2026-12-31 11:56 · 自动抓取",
       "items": [
         {
           "title": "2026年天津大学工业工程产教融合冬季研讨会成功举办",
@@ -111,8 +111,8 @@
       ]
     },
     "河北省": {
-      "_intensity": 39,
-      "_meta": "2026-12-31 11:49 · 自动抓取",
+      "_intensity": 40,
+      "_meta": "2026-12-31 11:56 · 自动抓取",
       "items": [
         {
           "title": "河北承德：晨光落古垣 冬雪映长城",
@@ -146,7 +146,7 @@
         },
         {
           "title": "美丽河北丨好美！衡水湖灰鹤起舞迎朝阳#美丽河北见证官李明作品欣赏",
-          "time": "2小时前",
+          "time": "3小时前",
           "source": "河北广播电视台",
           "url": "https://www.hebtv.com/0/0rmhlm/tj/hbwl/xl/12670604.shtml"
         },
@@ -158,33 +158,39 @@
         },
         {
           "title": "京冀首条跨省域城市轨道交通线路 北京地铁22号线开通",
-          "time": "2小时前",
+          "time": "3小时前",
           "source": "国务院国有资产监督管理委员会",
           "url": "http://wap.sasac.gov.cn/n2588025/n2588124/c36420748/content.html"
         }
       ]
     },
     "山西省": {
-      "_intensity": 29,
-      "_meta": "2026-12-31 11:49 · 自动抓取",
+      "_intensity": 31,
+      "_meta": "2026-12-31 11:56 · 自动抓取",
       "items": [
         {
-          "title": "山西运城：火烈鸟翩跹盐湖湿地",
-          "time": "1小时前",
+          "title": "CBA常规赛：山西汾酒队胜北京控股队",
+          "time": "2小时前",
           "source": "新华网",
-          "url": "http://www.news.cn/gongyi/20261231/8db9bf1af8fd4e20a7182336b752e3b2/c.html"
+          "url": "http://www.news.cn/sports/20261231/5ac9da6433c84744a3bd804102275e0f/c.html"
+        },
+        {
+          "title": "山西省柳林县来校交流",
+          "time": "3小时前",
+          "source": "中国石油大学（华东）",
+          "url": "https://news.upc.edu.cn/info/1432/122150.htm"
         },
         {
           "title": "山西现存木构古建筑为何这么多? 单霁翔这样分析",
           "time": "17小时前",
           "source": "新华网客户端",
-          "url": "https://www.baidu.com/s?wd=%E5%B1%B1%E8%A5%BF%E7%8E%B0%E5%AD%98%E6%9C%A8%E6%9E%84%E5%8F%A4%E5%BB%BA%E7%AD%91%E4%B8%BA%E4%BD%95%E8%BF%99%E4%B9%88%E5%A4%9A%3F%20%E5%8D%95%E9%9C%81%E7%BF%94%E8%BF%99%E6%A0%B7%E5%88%86%E6%9E%90"
+          "url": "https://app.xinhuanet.com/news/article.html?articleId=2026123034613502dc0142e5a275c3c4df3e32ae&share_device_token=ce66cbaaf199de98d23724d08ad91208&share_time=1798613209926&share_type=1&timestamp=33694"
         },
         {
           "title": "山西太原杏花岭光伏项目（一期200兆瓦）并网发电",
           "time": "4小时前",
           "source": "中国电力建设集团",
-          "url": "https://www.baidu.com/s?wd=%E5%B1%B1%E8%A5%BF%E5%A4%AA%E5%8E%9F%E6%9D%8F%E8%8A%B1%E5%B2%AD%E5%85%89%E4%BC%8F%E9%A1%B9%E7%9B%AE%EF%BC%88%E4%B8%80%E6%9C%9F200%E5%85%86%E7%93%A6%EF%BC%89%E5%B9%B6%E7%BD%91%E5%8F%91%E7%94%B5"
+          "url": "https://www.powerchina.cn/zxzx/jcdt/art/2026/art_e1771d863ce3470797c2731ac9603875.html"
         },
         {
           "title": "小央跑会｜山西以高效能监管保障药品高水平安全",
@@ -209,18 +215,12 @@
           "time": "2小时前",
           "source": "证券之星",
           "url": "https://stock.stockstar.com/RB2026123100010461.shtml"
-        },
-        {
-          "title": "【调研快报】盛龙股份接待山西证券等2家机构调研",
-          "time": "3小时前",
-          "source": "东方财富",
-          "url": "https://wap.eastmoney.com/a/202612313968761580.html"
         }
       ]
     },
     "内蒙古自治区": {
-      "_intensity": 14,
-      "_meta": "2026-12-31 11:49 · 自动抓取",
+      "_intensity": 13,
+      "_meta": "2026-12-31 11:56 · 自动抓取",
       "items": [
         {
           "title": "寒潮持续！内蒙古局地阵风可达8级 呼和浩特明晨最低温零下24℃",
@@ -273,12 +273,12 @@
       ]
     },
     "辽宁省": {
-      "_intensity": 24,
-      "_meta": "2026-12-31 11:49 · 自动抓取",
+      "_intensity": 25,
+      "_meta": "2026-12-31 11:56 · 自动抓取",
       "items": [
         {
           "title": "光明日报：辽宁：培育新质生产力助老企业解困",
-          "time": "1小时前",
+          "time": "2小时前",
           "source": "辽宁省人民政府",
           "url": "https://www.ln.gov.cn/web/ywdt/zymtkln/2026123109005251890/index.shtml"
         },
@@ -286,7 +286,7 @@
           "title": "百余件辽宁非遗精品亮相辽阳",
           "time": "2小时前",
           "source": "新华网",
-          "url": "https://www.baidu.com/s?wd=%E7%99%BE%E4%BD%99%E4%BB%B6%E8%BE%BD%E5%AE%81%E9%9D%9E%E9%81%97%E7%B2%BE%E5%93%81%E4%BA%AE%E7%9B%B8%E8%BE%BD%E9%98%B3"
+          "url": "http://www.news.cn/culture/20261231/c108989568c04266a88c79b033657eda/c.html"
         },
         {
           "title": "关于组织2026年度辽宁省社会科学规划基金项目（高校思政专项）申报工作的通知",
@@ -316,7 +316,7 @@
           "title": "辽宁省人民政府",
           "time": "3小时前",
           "source": "辽宁省人民政府",
-          "url": "https://www.baidu.com/s?wd=%E8%BE%BD%E5%AE%81%E7%9C%81%E4%BA%BA%E6%B0%91%E6%94%BF%E5%BA%9C"
+          "url": "https://www.ln.gov.cn/web/zwgkx/rdxx01_105674/2026123108121322399/index.shtml"
         },
         {
           "title": "辽宁桓仁：冰葡萄串起富民产业链",
@@ -328,11 +328,11 @@
     },
     "吉林省": {
       "_intensity": 22,
-      "_meta": "2026-12-31 11:49 · 自动抓取",
+      "_meta": "2026-12-31 11:56 · 自动抓取",
       "items": [
         {
           "title": "“凡星闪耀——吉林省2026年度人物盛典”举行",
-          "time": "4小时前",
+          "time": "5小时前",
           "source": "吉林省人民政府",
           "url": "http://www.jl.gov.cn/yaowen/202612/t20261231_3699107.html"
         },
@@ -344,7 +344,7 @@
         },
         {
           "title": "我省两地公交、冰雪直通车免费乘坐-中国吉林网",
-          "time": "25分钟前",
+          "time": "32分钟前",
           "source": "news.cnjiwang.com",
           "url": "https://news.cnjiwang.com/jlxwdt/sn/202612/4112685.html"
         },
@@ -362,7 +362,7 @@
         },
         {
           "title": "吉林长春：老人在医院停车场昏厥 下班护士紧急施救",
-          "time": "1小时前",
+          "time": "2小时前",
           "source": "中国新闻网",
           "url": "https://www.chinanews.com.cn/sh/shipin/2026/12-31/news1079487.shtml"
         },
@@ -382,13 +382,13 @@
     },
     "黑龙江省": {
       "_intensity": 23,
-      "_meta": "2026-12-31 11:49 · 自动抓取",
+      "_meta": "2026-12-31 11:56 · 自动抓取",
       "items": [
         {
           "title": "黑龙江省文化和旅游厅、省气象台联合发布2027年元旦假期旅游气象提示",
-          "time": "35分钟前",
+          "time": "43分钟前",
           "source": "黑龙江省文化和旅游厅",
-          "url": "https://www.baidu.com/s?wd=%E9%BB%91%E9%BE%99%E6%B1%9F%E7%9C%81%E6%96%87%E5%8C%96%E5%92%8C%E6%97%85%E6%B8%B8%E5%8E%85%E3%80%81%E7%9C%81%E6%B0%94%E8%B1%A1%E5%8F%B0%E8%81%94%E5%90%88%E5%8F%91%E5%B8%832027%E5%B9%B4%E5%85%83%E6%97%A6%E5%81%87%E6%9C%9F%E6%97%85%E6%B8%B8%E6%B0%94%E8%B1%A1%E6%8F%90%E7%A4%BA"
+          "url": "https://wlt.hlj.gov.cn/wlt/c114145/202612/c00_32009473.shtml"
         },
         {
           "title": "跨年寒潮将至！黑龙江多地降温超10℃ 哈尔滨或跌破零下30℃",
@@ -410,9 +410,9 @@
         },
         {
           "title": "vlog｜冰封旷野两江欢腾 带你沉浸式体验黑龙江肇源冬捕现场",
-          "time": "53分钟前",
+          "time": "1小时前",
           "source": "新华网",
-          "url": "https://www.baidu.com/s?wd=vlog%EF%BD%9C%E5%86%B0%E5%B0%81%E6%97%B7%E9%87%8E%E4%B8%A4%E6%B1%9F%E6%AC%A2%E8%85%BE%20%E5%B8%A6%E4%BD%A0%E6%B2%89%E6%B5%B8%E5%BC%8F%E4%BD%93%E9%AA%8C%E9%BB%91%E9%BE%99%E6%B1%9F%E8%82%87%E6%BA%90%E5%86%AC%E6%8D%95%E7%8E%B0%E5%9C%BA"
+          "url": "http://www.hlj.xinhuanet.com/20261231/ee8b441f84e24f4594cc923ad9115980/c.html"
         },
         {
           "title": "黑龙江省鹤岗市政府原副市长周长友被“双开”",
@@ -435,8 +435,8 @@
       ]
     },
     "上海市": {
-      "_intensity": 59,
-      "_meta": "2026-12-31 11:49 · 自动抓取",
+      "_intensity": 60,
+      "_meta": "2026-12-31 11:56 · 自动抓取",
       "items": [
         {
           "title": "寒风来袭，上海国企筑牢安全防线，守护城市温度_国企动态",
@@ -458,7 +458,7 @@
         },
         {
           "title": "【外媒瞧一瞧】在上海 “中国游”具象化了",
-          "time": "59分钟前",
+          "time": "1小时前",
           "source": "中国日报网",
           "url": "https://cn.chinadaily.com.cn/a/202612/31/WS6b35c2a9e4b0e14252fd4441.html"
         },
@@ -470,7 +470,7 @@
         },
         {
           "title": "新型储能装机超3GW！上海新型电力系统十五五规划印发！",
-          "time": "56分钟前",
+          "time": "1小时前",
           "source": "https://www.gdshe.org/",
           "url": "https://www.gdshe.org/article/28795.html"
         },
@@ -490,7 +490,7 @@
     },
     "江苏省": {
       "_intensity": 66,
-      "_meta": "2026-12-31 11:49 · 自动抓取",
+      "_meta": "2026-12-31 11:56 · 自动抓取",
       "items": [
         {
           "title": "国家知识产权局、 江苏省人民政府召开共建科技创新和产业创新深度融合知识产权强省推进大会",
@@ -514,7 +514,7 @@
           "title": "江苏南京：长江岸线现“鸟浪”奇观",
           "time": "1小时前",
           "source": "新华网江苏频道",
-          "url": "https://www.baidu.com/s?wd=%E6%B1%9F%E8%8B%8F%E5%8D%97%E4%BA%AC%EF%BC%9A%E9%95%BF%E6%B1%9F%E5%B2%B8%E7%BA%BF%E7%8E%B0%E2%80%9C%E9%B8%9F%E6%B5%AA%E2%80%9D%E5%A5%87%E8%A7%82"
+          "url": "http://www.js.xinhuanet.com/20261231/8e8f1337c4bf40cd8d06879f7a007a82/c.html"
         },
         {
           "title": "江苏省无锡市古运河：千年水脉 一城清韵",
@@ -523,14 +523,8 @@
           "url": "https://news.gmw.cn/2026-12/31/content_39184164.htm"
         },
         {
-          "title": "江苏省“十五五”交通运输综合行政执法监督实施方案印发",
-          "time": "1小时前",
-          "source": "赛文交通网",
-          "url": "https://www.7its.com/?m=home&c=View&a=index&aid=33427"
-        },
-        {
           "title": "江苏高速免领卡通行服务上线：免领卡、不装设备，手机号加车牌即可开通",
-          "time": "37分钟前",
+          "time": "45分钟前",
           "source": "紫牛新闻",
           "url": "https://www.yzwb.net/news/ch/202612/t20261231_427967.html"
         },
@@ -539,24 +533,30 @@
           "time": "1小时前",
           "source": "国际能源网",
           "url": "https://power.in-en.com/html/power-2483169.shtml"
+        },
+        {
+          "title": "集中推介好政策、好地块、好房子 江苏求解楼市“稳”与“转”",
+          "time": "1小时前",
+          "source": "搜狐网",
+          "url": "https://m.sohu.com/a/1122229212_120988576?scm=10001.325_13-325_13.0.0-0-0-0-0.5_1334"
         }
       ]
     },
     "浙江省": {
       "_intensity": 42,
-      "_meta": "2026-12-31 11:49 · 自动抓取",
+      "_meta": "2026-12-31 11:56 · 自动抓取",
       "items": [
-        {
-          "title": "因参股公司债务违约 浙江东日1.15亿元银行资金被冻结",
-          "time": "5小时前",
-          "source": "东方财富",
-          "url": "https://emwap.eastmoney.com/a/202612303968400658.html"
-        },
         {
           "title": "浙江绍兴：水乡古镇里寻年俗风情",
           "time": "19小时前",
           "source": "新华网",
           "url": "https://www.news.cn/photo/20261230/c88ab9a8336645039ba88dd6fb8c13fa/c.html"
+        },
+        {
+          "title": "因参股公司债务违约 浙江东日1.15亿元银行资金被冻结",
+          "time": "5小时前",
+          "source": "东方财富",
+          "url": "https://emwap.eastmoney.com/a/202612303968400658.html"
         },
         {
           "title": "今晚衢州见！浙江卫视跨年演唱会邀你一起迎接更好的2027",
@@ -572,7 +572,7 @@
         },
         {
           "title": "喜报 | 创邻科技入选浙江省“科技新小龙”企业",
-          "time": "37分钟前",
+          "time": "45分钟前",
           "source": "中宏网",
           "url": "https://www.zhonghongwang.com/show-140-484804-1.html"
         },
@@ -590,7 +590,7 @@
         },
         {
           "title": "阜博集团入选2026年浙江省服务业领军企业",
-          "time": "1小时前",
+          "time": "2小时前",
           "source": "温州新闻网",
           "url": "https://www.66wz.com/wendu/system/2026/12/31/105897791.shtml"
         }
@@ -598,7 +598,7 @@
     },
     "安徽省": {
       "_intensity": 31,
-      "_meta": "2026-12-31 11:49 · 自动抓取",
+      "_meta": "2026-12-31 11:56 · 自动抓取",
       "items": [
         {
           "title": "皖高峰丨安徽，把“改革开放”写进发展每一程",
@@ -607,22 +607,16 @@
           "url": "http://ah.people.com.cn/n2/2026/1231/c412825-41795256.html"
         },
         {
-          "title": "安徽省人民政府关于印发《美丽安徽建设“十五五”规划》的通知",
-          "time": "3小时前",
-          "source": "凤凰网安徽",
-          "url": "https://ah.ifeng.com/c/8zHMk4CtrrT"
-        },
-        {
-          "title": "这里是安徽 | 2026安徽被“看见”",
-          "time": "1小时前",
-          "source": "中安在线",
-          "url": "https://h5.anhuinews.com/pc/post/?k=a421814f63"
-        },
-        {
           "title": "安徽黄山：长桌开席迎新年",
           "time": "2小时前",
           "source": "新华网",
           "url": "http://csj.xinhuanet.com/20261231/20185368aa0d49e5933779271802c936/c.html"
+        },
+        {
+          "title": "安徽省人民政府关于印发《美丽安徽建设“十五五”规划》的通知",
+          "time": "3小时前",
+          "source": "凤凰网安徽",
+          "url": "https://ah.ifeng.com/c/8zHMk4CtrrT"
         },
         {
           "title": "安徽皖投置业2亿元中票2027年1月8日付息 应偿380万元",
@@ -631,10 +625,16 @@
           "url": "https://www.guandian.cn/article/20261231/650764.html"
         },
         {
-          "title": "国元证券党委书记、董事长沈和付：耐心资本＋链式投资 助力安徽制造强省建设",
+          "title": "这里是安徽 | 2026安徽被“看见”",
+          "time": "1小时前",
+          "source": "中安在线",
+          "url": "https://h5.anhuinews.com/pc/post/?k=a421814f63"
+        },
+        {
+          "title": "《安徽省现代化综合交通运输体系发展“十五五”规划》印发",
           "time": "2小时前",
-          "source": "中证网",
-          "url": "https://www.cs.com.cn/tzjj/03/2026/12/31/detail_2026123110063313.html"
+          "source": "钢铁网",
+          "url": "https://news.mysteel.com/a/26123109/F178676D0BCE53F3.html"
         },
         {
           "title": "安徽长江南岸规模最大的火力发电基地启动建设",
@@ -643,38 +643,44 @@
           "url": "https://www.cpnn.com.cn/news/dianli2023/202612/t20261230_1936068.html"
         },
         {
-          "title": "《安徽省现代化综合交通运输体系发展“十五五”规划》印发",
+          "title": "国元证券党委书记、董事长沈和付：耐心资本＋链式投资 助力安徽制造强省建设",
           "time": "2小时前",
-          "source": "钢铁网",
-          "url": "https://news.mysteel.com/a/26123109/F178676D0BCE53F3.html"
+          "source": "中证网",
+          "url": "https://www.cs.com.cn/tzjj/03/2026/12/31/detail_2026123110063313.html"
         }
       ]
     },
     "福建省": {
       "_intensity": 24,
-      "_meta": "2026-12-31 11:49 · 自动抓取",
+      "_meta": "2026-12-31 11:56 · 自动抓取",
       "items": [
         {
           "title": "唱响主旋律 汇聚正能量为福建奋勇争先营造良好舆论氛围",
           "time": "11小时前",
           "source": "新福建",
-          "url": "https://www.baidu.com/s?wd=%E5%94%B1%E5%93%8D%E4%B8%BB%E6%97%8B%E5%BE%8B%20%E6%B1%87%E8%81%9A%E6%AD%A3%E8%83%BD%E9%87%8F%E4%B8%BA%E7%A6%8F%E5%BB%BA%E5%A5%8B%E5%8B%87%E4%BA%89%E5%85%88%E8%90%A5%E9%80%A0%E8%89%AF%E5%A5%BD%E8%88%86%E8%AE%BA%E6%B0%9B%E5%9B%B4"
+          "url": "https://fjrb.fjdaily.com/pc/con/202612/30/content_588852.html"
         },
         {
-          "title": "福建发布推进两岸融合发展示范区建设第六批政策措施",
+          "title": "是什么让福建的这座城市格外动人？",
           "time": "1小时前",
-          "source": "中新网福建",
-          "url": "https://www.fj.chinanews.com.cn/news/2026/2026-12-31/596194.html"
+          "source": "人民网-福建频道",
+          "url": "http://fj.people.com.cn/n2/2026/1231/c181466-41795436.html"
         },
         {
           "title": "人民日报刊发福建省习近平新时代中国特色社会主义思想研究中心署名文章《守正创新做好新时代党的新闻舆论工作》",
-          "time": "1小时前",
+          "time": "2小时前",
           "source": "大武夷新闻网",
           "url": "https://www.greatwuyi.com/xwzx/content/202612/31/c28954850.html"
         },
         {
+          "title": "福建省2027年度公开遴选公务员公告- 社会",
+          "time": "18分钟前",
+          "source": "东南网",
+          "url": "https://fjnews.fjsen.com/wap/2026-12/31/content_32308669.htm"
+        },
+        {
           "title": "魏晓奎被查，福建省委：坚决拥护党中央决定",
-          "time": "4小时前",
+          "time": "5小时前",
           "source": "观察者网",
           "url": "https://www.guancha.cn/ZhengZhi/2026_12_31_914658.shtml"
         },
@@ -685,28 +691,22 @@
           "url": "https://www.zaobao.com.sg/news/china/story20261230-10225446"
         },
         {
-          "title": "批准确认！福建67人获评高级职称- 社会",
-          "time": "14小时前",
-          "source": "东南网",
-          "url": "https://fjnews.fjsen.com/wap/2026-12/30/content_32308335.htm"
+          "title": "福建晋江：世界仅存的摩尼教遗迹——草庵",
+          "time": "2小时前",
+          "source": "中国新闻网",
+          "url": "https://www.chinanews.com.cn/tp/hd2011/2026/12-31/1215292.shtml"
         },
         {
           "title": "“风自洛来”洛阳文物亮相福建博物院",
-          "time": "37分钟前",
+          "time": "44分钟前",
           "source": "新浪财经",
           "url": "http://finance.sina.cn/2026-12-31/detail-inkfyhpq9060339.d.html?cre=tianyi&mod=wlocal&loc=14&r=0&rfunc=49&tj=cxvertical_wlocal&tr=1047&pos=76"
-        },
-        {
-          "title": "华电福建华安水电厂：筑牢“三道防线” 答好本质安全“高分答卷”",
-          "time": "16小时前",
-          "source": "中国能源新闻网",
-          "url": "https://www.cpnn.com.cn/news/nyqy/202612/t20261230_1936097.html"
         }
       ]
     },
     "江西省": {
-      "_intensity": 45,
-      "_meta": "2026-12-31 11:49 · 自动抓取",
+      "_intensity": 44,
+      "_meta": "2026-12-31 11:56 · 自动抓取",
       "items": [
         {
           "title": "江西推介2026年生态文明实践成果",
@@ -715,16 +715,16 @@
           "url": "https://jx.ifeng.com/c/8zHPQXtqjd3"
         },
         {
-          "title": "喜报！威尔高荣膺“2026年江西省制造业单项冠军企业”",
-          "time": "4小时前",
-          "source": "同花顺财经",
-          "url": "http://stock.10jqka.com.cn/20261231/c683448627.shtml"
-        },
-        {
           "title": "今年前三季度进出口总值创近4年同期最快增速 江西外贸从“拼数量”走向“拼品质”",
           "time": "4小时前",
           "source": "中国科技网",
           "url": "https://www.stdaily.com/web/gdxw/2026-12/31/content_638801.html"
+        },
+        {
+          "title": "喜报！威尔高荣膺“2026年江西省制造业单项冠军企业”",
+          "time": "5小时前",
+          "source": "同花顺财经",
+          "url": "http://stock.10jqka.com.cn/20261231/c683448627.shtml"
         },
         {
           "title": "一审胜诉执行受阻！江西长运子公司赣州方通逾千万元债权遭终结本次执行，被执行人资产多为轮候查封暂无法处置",
@@ -740,7 +740,7 @@
         },
         {
           "title": "福建省纪委原书记魏晓奎被查，曾在江西省工作多年",
-          "time": "12分钟前",
+          "time": "20分钟前",
           "source": "新浪财经",
           "url": "http://finance.sina.cn/2026-12-30/detail-inkfxfae5123785.d.html?cre=tianyi&mod=wlocal&loc=6&r=0&rfunc=90&tj=cxvertical_wlocal&tr=1047&pos=333"
         },
@@ -759,8 +759,8 @@
       ]
     },
     "山东省": {
-      "_intensity": 67,
-      "_meta": "2026-12-31 11:49 · 自动抓取",
+      "_intensity": 68,
+      "_meta": "2026-12-31 11:56 · 自动抓取",
       "items": [
         {
           "title": "山东东营：一口油井的“半径”",
@@ -794,7 +794,7 @@
         },
         {
           "title": "学习贯彻党的二十届五中全会精神 | 山东省学习贯彻党的二十届五中全会精神学术专家宣讲团走进威海市",
-          "time": "46分钟前",
+          "time": "54分钟前",
           "source": "威海新闻网",
           "url": "https://www.whnews.cn/news/node/2026-12/31/content_7401471.htm"
         },
@@ -806,15 +806,15 @@
         },
         {
           "title": "矿藏之外，何以兴城——山东资源型城市转型的调查与思考",
-          "time": "2小时前",
+          "time": "3小时前",
           "source": "人民网",
           "url": "http://sd.people.com.cn/n2/2026/1231/c166192-41795099.html"
         }
       ]
     },
     "河南省": {
-      "_intensity": 37,
-      "_meta": "2026-12-31 11:49 · 自动抓取",
+      "_intensity": 39,
+      "_meta": "2026-12-31 11:56 · 自动抓取",
       "items": [
         {
           "title": "河南洛阳：年宵花市场迎来销售旺季",
@@ -829,16 +829,16 @@
           "url": "https://m.21jingji.com/article/20261231/herald/01eefdce9e1f18036e4aa72036fd9ef5.html"
         },
         {
-          "title": "早安河南丨河南发布文旅发展“十五五”规划",
-          "time": "3小时前",
-          "source": "新浪网",
-          "url": "https://henan.sina.cn/news/m/2026-12-31/detail-inkfynvu1056768.d.html?pos=75"
-        },
-        {
           "title": "河南省高校代表团来校调研国际化办学工作",
           "time": "19小时前",
           "source": "南京信息工程大学",
           "url": "https://news.nuist.edu.cn/info/1005/132903.htm"
+        },
+        {
+          "title": "早安河南丨河南发布文旅发展“十五五”规划",
+          "time": "3小时前",
+          "source": "新浪网",
+          "url": "https://henan.sina.cn/news/m/2026-12-31/detail-inkfynvu1056768.d.html?pos=75"
         },
         {
           "title": "周祖翼到濮阳市调研",
@@ -847,28 +847,28 @@
           "url": "http://www.ha.xinhuanet.com/20261231/db47620d8dd746ff93354ef002a9aecf/c.html"
         },
         {
-          "title": "开局“十五五” 河南谱新篇·平顶山丨一“元”复始",
-          "time": "2小时前",
+          "title": "河南镇平：菇香飘满振兴路",
+          "time": "1小时前",
           "source": "搜狐网",
-          "url": "https://m.sohu.com/a/1122188555_121375869?scm=10001.325_13-325_13.0.0-0-0-0-0.5_1334"
+          "url": "https://m.sohu.com/a/1122227649_362042?scm=10001.325_13-325_13.0.0-0-0-0-0.5_1334"
         },
         {
-          "title": "河南桐柏：驻村帮扶 助力振兴",
-          "time": "1小时前",
-          "source": "http://www.jingjiribao.cn/",
-          "url": "http://www.jingjiribao.cn/static/detail.jsp?id=711861"
+          "title": "华为坤灵河南旗舰店落地郑州 场景化方案递到企业身边",
+          "time": "20小时前",
+          "source": "新华网",
+          "url": "http://www.news.cn/tech/20261230/8928e76dbcdc4f9f8ffc89cd60e28b5c/c.html"
         },
         {
-          "title": "河南省职业教育教学指导委员会工作会议召开",
-          "time": "1小时前",
-          "source": "https://www.eeahn.cn/",
-          "url": "https://www.eeahn.cn/portal/article/index.html?id=7728&cid=1"
+          "title": "河南出台文旅发展“十五五”规划",
+          "time": "2小时前",
+          "source": "正观新闻",
+          "url": "https://www.zhengguannews.cn/news/515550.html"
         }
       ]
     },
     "湖北省": {
-      "_intensity": 37,
-      "_meta": "2026-12-31 11:49 · 自动抓取",
+      "_intensity": 38,
+      "_meta": "2026-12-31 11:56 · 自动抓取",
       "items": [
         {
           "title": "湖北省第四次全国农业普查倒计时1天",
@@ -878,19 +878,19 @@
         },
         {
           "title": "湖北首座水上变电站投运",
-          "time": "4分钟前",
+          "time": "12分钟前",
           "source": "中国能源新闻网",
           "url": "https://www.cpnn.com.cn/news/dfny/202612/t20261231_1936148.html"
         },
         {
           "title": "30位“幸运车主”出炉！湖北汽车以旧换新第四轮抽奖送出暖冬“加油礼”",
-          "time": "29分钟前",
+          "time": "37分钟前",
           "source": "武汉市商务局",
           "url": "https://sw.wuhan.gov.cn/xwdt/mtbd/202612/t20261231_2905670.shtml"
         },
         {
           "title": "李军任湖北民族大学校长- 湖北日报新闻客户端",
-          "time": "2小时前",
+          "time": "3小时前",
           "source": "湖北日报传媒集团",
           "url": "https://news.hubeidaily.net/pc/c_6314217.html"
         },
@@ -902,7 +902,7 @@
         },
         {
           "title": "湖北大学新年献词丨在不确定的时代，做确定的创新者",
-          "time": "45分钟前",
+          "time": "53分钟前",
           "source": "中国教育在线",
           "url": "https://hubei.eol.cn/hubgd/202612/t20261231_2812638.shtml"
         },
@@ -921,26 +921,26 @@
       ]
     },
     "湖南省": {
-      "_intensity": 49,
-      "_meta": "2026-12-31 11:49 · 自动抓取",
+      "_intensity": 51,
+      "_meta": "2026-12-31 11:56 · 自动抓取",
       "items": [
         {
           "title": "2026年国际青年学者岳麓论坛举行",
-          "time": "13分钟前",
+          "time": "21分钟前",
           "source": "湖南大学新闻网",
           "url": "https://news.hnu.edu.cn/info/1003/40621.htm"
         },
         {
-          "title": "元旦出行新选择！湖南两条高速上新",
+          "title": "致敬2026！回望湖南奋进足迹",
           "time": "1小时前",
           "source": "华声在线",
-          "url": "https://hunan.voc.com.cn/news/202612/34659653.html"
+          "url": "https://hunan.voc.com.cn/news/202612/34659218.html"
         },
         {
-          "title": "问药潇湘丨从深山到世界，湖南这样锻造“标”杆",
-          "time": "5小时前",
+          "title": "2031年通车！黔吉铁路开工建设",
+          "time": "1小时前",
           "source": "湖南红网",
-          "url": "https://gov.rednet.cn/content/646056/74/16624639.html"
+          "url": "https://hn.rednet.cn/content/646056/75/16625527.html"
         },
         {
           "title": "王志军走访中央媒体驻湘机构",
@@ -950,7 +950,7 @@
         },
         {
           "title": "湖南省辰溪抽水蓄能电站下水库大坝顺利填筑到顶",
-          "time": "1小时前",
+          "time": "2小时前",
           "source": "碳索储能网",
           "url": "https://mcn.solarbe.com/news/20261231/50042044.html"
         },
@@ -961,32 +961,32 @@
           "url": "http://hunan.gov.cn/topic/jdz2027/jdzqnl2027/202612/t20261230_idea1110147477.html"
         },
         {
-          "title": "让“跑道冠军”更值得信任！湖南日报智眸可信GEO牵手优冠体育",
-          "time": "2小时前",
-          "source": "华声在线",
-          "url": "https://hunan.voc.com.cn/news/202612/34656948.html"
+          "title": "高光时刻！2026年度湖南教育新闻事件及新闻人物揭晓",
+          "time": "1小时前",
+          "source": "新湖南",
+          "url": "https://m.voc.com.cn/xhn/news/202612/34655913.html"
         },
         {
-          "title": "工商银行湖南省分行落地辖内首笔省级EOD试点项目贷款",
-          "time": "16分钟前",
+          "title": "问药潇湘丨从深山到世界，湖南这样锻造“标”杆",
+          "time": "6小时前",
           "source": "湖南红网",
-          "url": "https://money.rednet.cn/content/646056/75/16625684.html"
+          "url": "https://gov.rednet.cn/content/646056/74/16624639.html"
         }
       ]
     },
     "广东省": {
       "_intensity": 39,
-      "_meta": "2026-12-31 11:49 · 自动抓取",
+      "_meta": "2026-12-31 11:56 · 自动抓取",
       "items": [
         {
           "title": "跨境养老热起来，金融服务如何接上？广东探索粤港澳养老金融融合发展新路径",
-          "time": "11分钟前",
+          "time": "18分钟前",
           "source": "中共广东省委港澳工作办公室",
           "url": "https://www.gdhmo.gov.cn/xwzx/mtgz/content/post_125667.html"
         },
         {
           "title": "日均车流量848万！广东明日迎2027年第一个车流高峰",
-          "time": "19分钟前",
+          "time": "27分钟前",
           "source": "21财经",
           "url": "https://m.21jingji.com/article/20261231/herald/e9a2e955d8551650b6b822208de4d366.html"
         },
@@ -1029,8 +1029,8 @@
       ]
     },
     "广西壮族自治区": {
-      "_intensity": 17,
-      "_meta": "2026-12-31 11:49 · 自动抓取",
+      "_intensity": 18,
+      "_meta": "2026-12-31 11:56 · 自动抓取",
       "items": [
         {
           "title": "生态环境部部长黄润秋赴广西壮族自治区调研生态环境保护工作",
@@ -1084,7 +1084,7 @@
     },
     "海南省": {
       "_intensity": 26,
-      "_meta": "2026-12-31 11:49 · 自动抓取",
+      "_meta": "2026-12-31 11:56 · 自动抓取",
       "items": [
         {
           "title": "南航海南分公司以“双赛道”锤炼一线过硬班组",
@@ -1093,10 +1093,10 @@
           "url": "http://www.caacnews.com.cn/1/6/202612/t20261231_1399298.html"
         },
         {
-          "title": "海南自贸港航运制度型开放再提速",
-          "time": "2小时前",
+          "title": "海南多措并举吸引航运保险资源集聚",
+          "time": "13分钟前",
           "source": "中国新闻网",
-          "url": "https://www.hi.chinanews.com.cn/hnnew/2026-12-31/751221.html"
+          "url": "http://www.hi.chinanews.com.cn/hnnew/2026-12-31/751248.html"
         },
         {
           "title": "“留学海南”配套持续扩容",
@@ -1138,7 +1138,7 @@
     },
     "重庆市": {
       "_intensity": 45,
-      "_meta": "2026-12-31 11:49 · 自动抓取",
+      "_meta": "2026-12-31 11:56 · 自动抓取",
       "items": [
         {
           "title": "2026“十大重庆经济年度人物”揭晓",
@@ -1148,7 +1148,7 @@
         },
         {
           "title": "重庆高水平建设具有全球竞争力的交通强市",
-          "time": "1小时前",
+          "time": "2小时前",
           "source": "华龙网",
           "url": "https://www.cqnews.net/c/6169/7910/web/content_1588086155747913728.html"
         },
@@ -1160,25 +1160,25 @@
         },
         {
           "title": "罗成任重庆市副市长，此前任黔江区委书记",
-          "time": "57分钟前",
+          "time": "1小时前",
           "source": "上观",
           "url": "https://www.jfdaily.com/news/detail?id=1240089"
         },
         {
           "title": "罗成任重庆市副市长",
-          "time": "47分钟前",
+          "time": "55分钟前",
           "source": "联合早报",
           "url": "https://www.zaobao.com.sg/news/china/story20261231-10228560"
         },
         {
           "title": "罗成任重庆市副市长",
-          "time": "40分钟前",
+          "time": "47分钟前",
           "source": "中国新闻网",
           "url": "https://www.chinanews.com.cn/gn/2026/12-31/10757788.shtml"
         },
         {
           "title": "罗成任重庆市副市长",
-          "time": "2小时前",
+          "time": "3小时前",
           "source": "京报网",
           "url": "https://news.bjd.com.cn/2026/12/31/12087706.shtml"
         },
@@ -1191,8 +1191,8 @@
       ]
     },
     "四川省": {
-      "_intensity": 51,
-      "_meta": "2026-12-31 11:49 · 自动抓取",
+      "_intensity": 52,
+      "_meta": "2026-12-31 11:56 · 自动抓取",
       "items": [
         {
           "title": "“四川造”动画《那年那兔那些事儿·长征篇》走进高校",
@@ -1202,7 +1202,7 @@
         },
         {
           "title": "四川水运建设三年大会战首批项目开工，乐山港大件码头破土动工",
-          "time": "39分钟前",
+          "time": "47分钟前",
           "source": "四川新闻",
           "url": "https://sichuan.scol.com.cn/ggxw/202612/83384416.html"
         },
@@ -1245,14 +1245,20 @@
       ]
     },
     "贵州省": {
-      "_intensity": 25,
-      "_meta": "2026-12-31 11:49 · 自动抓取",
+      "_intensity": 29,
+      "_meta": "2026-12-31 11:56 · 自动抓取",
       "items": [
         {
           "title": "来贵州冷着玩 热着过！南国冰雪·温泉康养新玩法",
           "time": "3小时前",
           "source": "人民网贵州",
           "url": "http://gz.people.com.cn/n2/2026/1231/c222152-41795065.html"
+        },
+        {
+          "title": "3.76万户商户接入明厨亮灶 贵州网络餐饮监管转向智慧赋能",
+          "time": "1小时前",
+          "source": "国际在线",
+          "url": "https://gz.cri.cn/n/20261231/f37f39f8-cf54-4b03-a4c7-3043e461698c.html"
         },
         {
           "title": "《中国茶百科全书（第一卷·贵州卷）》书评 | 范同寿：把贵州茶一茶事结成了一根完整的链条",
@@ -1289,18 +1295,12 @@
           "time": "19小时前",
           "source": "央广网",
           "url": "https://gz.cnr.cn/zhongdianliutiao/20261230/t20261230_527920580.shtml"
-        },
-        {
-          "title": "贵州纳雍：协作项目建进村 群众就业不出门",
-          "time": "17小时前",
-          "source": "中国日报网",
-          "url": "https://cn.chinadaily.com.cn/a/202612/30/WS6b34e18fe4b0e14252fd4366.html"
         }
       ]
     },
     "云南省": {
-      "_intensity": 24,
-      "_meta": "2026-12-31 11:49 · 自动抓取",
+      "_intensity": 25,
+      "_meta": "2026-12-31 11:56 · 自动抓取",
       "items": [
         {
           "title": "云南昆明：花灯璀璨迎新年",
@@ -1315,28 +1315,28 @@
           "url": "https://www.cnr.cn/yn/cjrh/20261231/t20261231_527920995.shtml"
         },
         {
+          "title": "云南发布2027年赛事“全年赛历” 四季山河皆为赛场",
+          "time": "41分钟前",
+          "source": "中国新闻网",
+          "url": "https://www.chinanews.com.cn/ty/2026/12-31/10757796.shtml"
+        },
+        {
           "title": "云南昆明：6万余亩湖滨生态带守护滇池- 精彩图片",
           "time": "2小时前",
           "source": "东南网",
           "url": "http://news.fjsen.com/2026-12/31/content_32308447.htm"
         },
         {
-          "title": "云南发布2027年赛事“全年赛历” 四季山河皆为赛场",
-          "time": "33分钟前",
-          "source": "中国新闻网",
-          "url": "https://www.chinanews.com.cn/ty/2026/12-31/10757796.shtml"
+          "title": "高管动向｜云南白药财务总监因家庭原因辞职，去年税前年薪184万元",
+          "time": "2小时前",
+          "source": "东方财富",
+          "url": "https://wap.eastmoney.com/a/202612013944232741.html"
         },
         {
           "title": "云南强化标准引领 以高标准支撑高质量跨越式发展",
           "time": "3小时前",
           "source": "搜狐网",
           "url": "https://m.sohu.com/a/1122149991_362042?scm=10001.325_13-325_13.0.0-0-0-0-0.5_1334"
-        },
-        {
-          "title": "云南铜业：董事会审议通过《云南铜业股份有限公司关于公司本部组织机构调整的议案》等多项议案",
-          "time": "11小时前",
-          "source": "东方财富",
-          "url": "https://wap.eastmoney.com/a/202612303968201489.html"
         },
         {
           "title": "2027年云南体育赛事赛历发布 四大系列赛事贯穿全年",
@@ -1346,7 +1346,7 @@
         },
         {
           "title": "【云新发布】标准赋能全链条发展！云南亮出标准化工作“成绩单”",
-          "time": "12小时前",
+          "time": "13小时前",
           "source": "昆明信息港",
           "url": "https://www.kunming.cn/news/c/2026-12-30/14097029.shtml"
         }
@@ -1354,7 +1354,7 @@
     },
     "西藏自治区": {
       "_intensity": 20,
-      "_meta": "2026-12-31 11:49 · 自动抓取",
+      "_meta": "2026-12-31 11:56 · 自动抓取",
       "items": [
         {
           "title": "西藏举行2027年新年音乐会",
@@ -1370,7 +1370,7 @@
         },
         {
           "title": "西藏琼结县实现自来水普及率100%_现代西藏",
-          "time": "1小时前",
+          "time": "2小时前",
           "source": "中国西藏网",
           "url": "http://m.tibet.cn/cn/in/xzxw/202612/t20261231_8084032.html"
         },
@@ -1408,7 +1408,7 @@
     },
     "陕西省": {
       "_intensity": 21,
-      "_meta": "2026-12-31 11:49 · 自动抓取",
+      "_meta": "2026-12-31 11:56 · 自动抓取",
       "items": [
         {
           "title": "民建陕西省委召开十届七次全委会议",
@@ -1436,13 +1436,13 @@
         },
         {
           "title": "力争到“十五五末” 陕西省属企业资产总额达到4万亿元",
-          "time": "17分钟前",
+          "time": "25分钟前",
           "source": "搜狐网",
           "url": "https://m.sohu.com/a/1122270043_121620820?scm=10001.325_13-325_13.0.0-0-0-0-0.5_1334"
         },
         {
           "title": "“兵马俑——中国秦汉时期的文化遗产”展览在俄举行",
-          "time": "30分钟前",
+          "time": "38分钟前",
           "source": "新华网客户端",
           "url": "https://app.xinhuanet.com/news/article.html?articleId=202612311fa2c3a4d5374795b4781ba7647da7b6"
         },
@@ -1454,16 +1454,22 @@
         },
         {
           "title": "李梅当选陕西省文联主席，阎延安当选陕西省作协主席",
-          "time": "25分钟前",
+          "time": "32分钟前",
           "source": "ThePaper.cn",
           "url": "https://www.thepaper.cn/newsDetail_forward_34822236"
         }
       ]
     },
     "甘肃省": {
-      "_intensity": 43,
-      "_meta": "2026-12-31 11:49 · 自动抓取",
+      "_intensity": 45,
+      "_meta": "2026-12-31 11:56 · 自动抓取",
       "items": [
+        {
+          "title": "地方动态 | 甘肃省数据标准化技术委员会在兰州成立",
+          "time": "2小时前",
+          "source": "国家数据局",
+          "url": "https://www.nda.gov.cn/sjj/swdt/dfdt/1231/20261231094453505069714_pc.html"
+        },
         {
           "title": "甘肃省“十五五”期间将纵深推进强科技行动",
           "time": "2小时前",
@@ -1484,7 +1490,7 @@
         },
         {
           "title": "非遗文化看甘肃（89）｜阮熙越：葫芦方寸间刻下“众生相”_文旅新闻眼",
-          "time": "2小时前",
+          "time": "3小时前",
           "source": "中国甘肃网",
           "url": "https://www.gscn.com.cn/tourism/system/2026/12/30/013602561.shtml"
         },
@@ -1496,37 +1502,31 @@
         },
         {
           "title": "甘肃临夏推行客运定制市场化改革",
-          "time": "30分钟前",
+          "time": "38分钟前",
           "source": "21财经",
           "url": "https://m.21jingji.com/article/20261231/herald/b87019a5f8211b0a07cffdef742bcaf2.html"
         },
         {
           "title": "甘肃老牌国企“同心向新”",
-          "time": "30分钟前",
+          "time": "38分钟前",
           "source": "中国新闻网",
           "url": "https://www.chinanews.com.cn/gn/2026/12-31/10757800.shtml"
-        },
-        {
-          "title": "甘肃路桥五环公司投资建设的G1816乌玛高速合赛（甘青界）段建成通车",
-          "time": "12分钟前",
-          "source": "每日甘肃网",
-          "url": "https://gansu.gansudaily.com.cn/system/2026/12/31/031481745.shtml"
         }
       ]
     },
     "青海省": {
       "_intensity": 38,
-      "_meta": "2026-12-31 11:49 · 自动抓取",
+      "_meta": "2026-12-31 11:56 · 自动抓取",
       "items": [
         {
           "title": "青海日报评出2026年青海省十大新闻-政务公开",
-          "time": "4小时前",
+          "time": "5小时前",
           "source": "青海省人民政府",
           "url": "http://www.qinghai.gov.cn/zwgk/system/2026/12/31/030115668.shtml"
         },
         {
           "title": "青海省多举措主动服务和融入全国统一大市场",
-          "time": "33分钟前",
+          "time": "41分钟前",
           "source": "中国新闻网",
           "url": "https://www.qh.chinanews.com.cn/cj/news/2026/1231/149747.html"
         },
@@ -1538,7 +1538,7 @@
         },
         {
           "title": "三峡能源：拟挂牌转让青海水电25.5475%全部股权",
-          "time": "55分钟前",
+          "time": "1小时前",
           "source": "www.gdshe.org",
           "url": "https://www.gdshe.org/article/28794.html"
         },
@@ -1550,7 +1550,7 @@
         },
         {
           "title": "湟水河畔鸟儿欢",
-          "time": "2小时前",
+          "time": "3小时前",
           "source": "青海新闻网",
           "url": "http://www.qhnews.com/newscenter/system/2026/12/30/030656191.shtml"
         },
@@ -1569,8 +1569,8 @@
       ]
     },
     "宁夏回族自治区": {
-      "_intensity": 5,
-      "_meta": "2026-12-31 11:49 · 自动抓取",
+      "_intensity": 6,
+      "_meta": "2026-12-31 11:56 · 自动抓取",
       "items": [
         {
           "title": "宁夏：法律援助，不负民心所托",
@@ -1586,7 +1586,7 @@
         },
         {
           "title": "2026年“宁夏好人”“新时代好少年”先进事迹发布",
-          "time": "32分钟前",
+          "time": "40分钟前",
           "source": "中国新闻网",
           "url": "https://www.chinanews.com.cn/sh/2026/12-31/10757798.shtml"
         },
@@ -1595,6 +1595,12 @@
           "time": "2小时前",
           "source": "中工网",
           "url": "https://www.workercn.cn/c/2026-12-31/8974892.shtml"
+        },
+        {
+          "title": "宁夏电网装机突破1亿千瓦，塞上绿电再创新高",
+          "time": "13分钟前",
+          "source": "见道网",
+          "url": "https://www.seetao.com/details/287901.html"
         },
         {
           "title": "宁夏：2027年普通高校招生表（导）演类（戏剧影视表演、戏剧影视导演）专业统一考试温馨提示",
@@ -1613,22 +1619,16 @@
           "time": "1天前",
           "source": "人民网",
           "url": "http://nx.people.com.cn/n2/2026/1230/c192493-41794024.html"
-        },
-        {
-          "title": "“我的青春在宁夏”志愿文学征文获奖作品揭晓",
-          "time": "21小时前",
-          "source": "fjrb.fjdaily.com",
-          "url": "https://fjrb.fjdaily.com/pc/con/202612/30/content_588839.html"
         }
       ]
     },
     "新疆维吾尔自治区": {
-      "_intensity": 23,
-      "_meta": "2026-12-31 11:49 · 自动抓取",
+      "_intensity": 25,
+      "_meta": "2026-12-31 11:56 · 自动抓取",
       "items": [
         {
           "title": "【迎峰度冬 能源保供】新疆首个核准“两个联营”示范项目全容量投产",
-          "time": "2小时前",
+          "time": "3小时前",
           "source": "国务院国有资产监督管理委员会",
           "url": "http://wap.sasac.gov.cn/n2588025/n2588124/c36420691/content.html"
         },
@@ -1664,7 +1664,7 @@
         },
         {
           "title": "新疆交建：12月30日融资买入689.77万元，融资融券余额2.6亿元",
-          "time": "1小时前",
+          "time": "2小时前",
           "source": "同花顺财经",
           "url": "http://stock.10jqka.com.cn/rzrq/20261231/c683457489.shtml"
         },
@@ -1678,7 +1678,7 @@
     },
     "台湾省": {
       "_intensity": 36,
-      "_meta": "2026-12-31 11:49 · 自动抓取",
+      "_meta": "2026-12-31 11:56 · 自动抓取",
       "items": [
         {
           "title": "2026年12月31日06时海洋天气公报",
@@ -1706,7 +1706,7 @@
         },
         {
           "title": "台北故居清拆前 走进李敖书房",
-          "time": "58分钟前",
+          "time": "1小时前",
           "source": "BBC",
           "url": "https://www.baidu.com/s?wd=%E5%8F%B0%E5%8C%97%E6%95%85%E5%B1%85%E6%B8%85%E6%8B%86%E5%89%8D%20%E8%B5%B0%E8%BF%9B%E6%9D%8E%E6%95%96%E4%B9%A6%E6%88%BF"
         },
@@ -1731,8 +1731,8 @@
       ]
     },
     "香港特别行政区": {
-      "_intensity": 56,
-      "_meta": "2026-12-31 11:49 · 自动抓取",
+      "_intensity": 57,
+      "_meta": "2026-12-31 11:56 · 自动抓取",
       "items": [
         {
           "title": "香港金管局引导金融业加强网络防卫韧性",
@@ -1742,7 +1742,7 @@
         },
         {
           "title": "更多高铁直达站点助香港扩容内地“朋友圈”",
-          "time": "14小时前",
+          "time": "15小时前",
           "source": "新华网",
           "url": "https://www.news.cn/gangao/20261230/840767a3951945b18ce4c70e5bb698d5/c.html"
         },
@@ -1760,13 +1760,13 @@
         },
         {
           "title": "5000架无人机点亮香港夜空 展现“中华文化瑰宝”",
-          "time": "44分钟前",
+          "time": "51分钟前",
           "source": "中国新闻网",
           "url": "https://www.chinanews.com.cn/dwq/2026/12-31/10757779.shtml"
         },
         {
           "title": "中共广东省委港澳工作办公室",
-          "time": "11分钟前",
+          "time": "18分钟前",
           "source": "中共广东省委港澳工作办公室",
           "url": "https://www.gdhmo.gov.cn/xwzx/sgazx/gayw/content/post_126010.html"
         },
@@ -1785,8 +1785,8 @@
       ]
     },
     "澳门特别行政区": {
-      "_intensity": 34,
-      "_meta": "2026-12-31 11:49 · 自动抓取",
+      "_intensity": 35,
+      "_meta": "2026-12-31 11:56 · 自动抓取",
       "items": [
         {
           "title": "经科局持续开展濒危物种进出口普法宣传 推动守法意识深入社区",
@@ -1804,7 +1804,7 @@
           "title": "梁靖崑澳门世界杯发挥引热议，老将状态竞争力是否下滑",
           "time": "1小时前",
           "source": "新浪网",
-          "url": "https://www.baidu.com/s?wd=%E6%A2%81%E9%9D%96%E5%B4%91%E6%BE%B3%E9%97%A8%E4%B8%96%E7%95%8C%E6%9D%AF%E5%8F%91%E6%8C%A5%E5%BC%95%E7%83%AD%E8%AE%AE%EF%BC%8C%E8%80%81%E5%B0%86%E7%8A%B6%E6%80%81%E7%AB%9E%E4%BA%89%E5%8A%9B%E6%98%AF%E5%90%A6%E4%B8%8B%E6%BB%91"
+          "url": "https://k.sina.com.cn/article_6355176019_m17acc4a5303301bnpv.html"
         },
         {
           "title": "五周年特别解读——“桃花源”产业之魅",
@@ -1831,10 +1831,10 @@
           "url": "http://hm.people.com.cn/n1/2026/1230/c42272-40860542.html"
         },
         {
-          "title": "澳门11月酒店业场所客房平均入住率升至91.3%",
-          "time": "16小时前",
-          "source": "观点网",
-          "url": "https://www.guandian.cn/article/20261230/650560.html"
+          "title": "澳门跨年盛典即将开启！用华为手机更省心 体验落地即联网",
+          "time": "9分钟前",
+          "source": "驱动之家",
+          "url": "https://news.mydrivers.com/1/1177/1177262.htm"
         }
       ]
     }
